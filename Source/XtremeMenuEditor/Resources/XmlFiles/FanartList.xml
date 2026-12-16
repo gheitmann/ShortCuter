@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item>
+    <Description>Moving Pictures</Description>
+    <SettingValue>fh.movingpicture</SettingValue>
+    <ImagesPath>MovingPictures\\Backdrops\\FullSize\\</ImagesPath>
+  </Item>
+  <Item>
+    <Description>TV Series</Description>
+    <SettingValue>fh.tvseries</SettingValue>
+    <ImagesPath>Fan Art\\fanart\\original\\</ImagesPath>
+  </Item>
+  <Item>
+    <Description>Movies (Scraper)</Description>
+    <SettingValue>fh.movie.scraper</SettingValue>
+    <ImagesPath>Skin FanArt\\Scraper\\movies\\</ImagesPath>
+  </Item>
+  <Item>
+    <Description>Music (Scraper)</Description>
+    <SettingValue>fh.music.scraper</SettingValue>
+    <ImagesPath>Skin FanArt\\Scraper\\music\\</ImagesPath>
+  </Item>
+  <Item>
+    <Description>Movies (User Define)</Description>
+    <SettingValue>fh.movie.userdef</SettingValue>
+    <ImagesPath>Skin FanArt\\UserDef\\movies\\</ImagesPath>
+  </Item>
+  <Item>
+    <Description>Music (User Define)</Description>
+    <SettingValue>fh.music.userdef</SettingValue>
+    <ImagesPath>Skin FanArt\\UserDef\\music\\</ImagesPath>
+  </Item>
+  <Item>
+    <Description>TV</Description>
+    <SettingValue>fh.tv.userdef</SettingValue>
+    <ImagesPath>Skin FanArt\\UserDef\\tv\\</ImagesPath>
+  </Item>
+  <Item>
+    <Description>Pictures</Description>
+    <SettingValue>fh.picture.userdef</SettingValue>
+    <ImagesPath>Skin FanArt\\UserDef\\pictures\\</ImagesPath>
+  </Item>
+  <Item>
+    <Description>Plugins</Description>
+    <SettingValue>fh.plugins.userdef</SettingValue>
+    <ImagesPath>Skin FanArt\\UserDef\\plugins\\</ImagesPath>
+  </Item>
+  <Item>
+    <Description>Games</Description>
+    <SettingValue>fh.games.userdef</SettingValue>
+    <ImagesPath>Skin FanArt\\UserDef\\games\\</ImagesPath>
+  </Item>
+  <Item>
+    <Description>ScoreCenter</Description>
+    <SettingValue>fh.scorecenter.userdef</SettingValue>
+    <ImagesPath>Skin FanArt\\UserDef\\scorecenter\\</ImagesPath>
+  </Item>
+</Items>

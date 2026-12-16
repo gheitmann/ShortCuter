@@ -1,0 +1,404 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{20CEBE32-A39E-4A61-B2BD-90BF16E2AEE8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ShortCuter</RootNamespace>
+    <AssemblyName>ShortCuter</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>
+    </DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <DebugSymbols>true</DebugSymbols>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>
+    </StartupObject>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Resources\Images\ShortCuter.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>true</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>true</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+    <DefineConstants>TRACE;DEBUG</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Common.Utils, Version=1.5.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalResources\Common.Utils.dll</HintPath>
+    </Reference>
+    <Reference Include="Core, Version=1.5.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalResources\Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Dialogs, Version=1.3.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalResources\Dialogs.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Microsoft.VisualBasic.PowerPacks.Vs, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Utils, Version=1.5.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalResources\Utils.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\Common\MediaPortalSkin.cs">
+      <Link>Configuration\MediaPortalSkin.cs</Link>
+    </Compile>
+    <Compile Include="..\Common\SkinItems.cs">
+      <Link>Configuration\SkinItems.cs</Link>
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="..\Common\SkinItems.designer.cs">
+      <Link>Configuration\SkinItems.designer.cs</Link>
+      <DependentUpon>SkinItems.cs</DependentUpon>
+    </Compile>
+    <Compile Include="..\Common\Tools.cs">
+      <Link>Tools.cs</Link>
+    </Compile>
+    <Compile Include="..\Common\VersionInfo.cs">
+      <Link>Configuration\VersionInfo.cs</Link>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="..\Common\VersionInfo.designer.cs">
+      <Link>Configuration\VersionInfo.designer.cs</Link>
+      <DependentUpon>VersionInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Configuration\KeyboardHook.cs" />
+    <Compile Include="LockKeys.cs" />
+    <Compile Include="LogHandler.cs" />
+    <Compile Include="Plugin\NavigatorDialog.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Plugin\RawInputHook.cs" />
+    <Compile Include="Plugin\ShortCuter.cs" />
+    <Compile Include="Configuration\ShortCuterConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuration\ShortCuterConfig.Designer.cs">
+      <DependentUpon>ShortCuterConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Configuration\ShortCuterKeyConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuration\ShortCuterKeyConfig.Designer.cs">
+      <DependentUpon>ShortCuterKeyConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ShortCuts.cs" />
+    <Compile Include="Configuration\SkinNavigatorConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuration\SkinNavigatorConfig.Designer.cs">
+      <DependentUpon>SkinNavigatorConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Configuration\Skin.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\Common\SkinItems.resx">
+      <Link>Configuration\SkinItems.resx</Link>
+      <DependentUpon>SkinItems.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\VersionInfo.resx">
+      <Link>Configuration\VersionInfo.resx</Link>
+      <DependentUpon>VersionInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\XmlFiles\DefaultConfig.xml">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\ShortCuterConfig.resx">
+      <DependentUpon>ShortCuterConfig.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\ShortCuterKeyConfig.resx">
+      <DependentUpon>ShortCuterKeyConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\SkinNavigatorConfig.resx">
+      <DependentUpon>SkinNavigatorConfig.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Resources\Images\SkinNavAnim.pspimage" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="..\Common\Resources\Images\IconEmpty.png">
+      <Link>Resources\Images\IconEmpty.png</Link>
+    </Content>
+    <Content Include="..\Common\Resources\Images\IconError.png">
+      <Link>Resources\Images\IconError.png</Link>
+    </Content>
+    <Content Include="..\Common\Resources\Images\SubRowAdd.png">
+      <Link>Resources\Images\SubRowAdd.png</Link>
+    </Content>
+    <Content Include="..\Common\Resources\Images\SubRowDown.png">
+      <Link>Resources\Images\SubRowDown.png</Link>
+    </Content>
+    <Content Include="..\Common\Resources\Images\SubRowRemove.png">
+      <Link>Resources\Images\SubRowRemove.png</Link>
+    </Content>
+    <Content Include="..\Common\Resources\Images\SubRowUp.png">
+      <Link>Resources\Images\SubRowUp.png</Link>
+    </Content>
+    <Content Include="ExternalResources\Dialogs.dll" />
+    <EmbeddedResource Include="Resources\Images\SkinNavigator.png" />
+    <Content Include="Resources\Images\SkinNavAdd.png" />
+    <Content Include="..\Common\Resources\Images\ArrowDown.png">
+      <Link>Resources\Images\ArrowDown.png</Link>
+    </Content>
+    <Content Include="..\Common\Resources\Images\Info.png">
+      <Link>Resources\Images\Info.png</Link>
+    </Content>
+    <Content Include="..\Common\Resources\Images\Ok.png">
+      <Link>Resources\Images\Ok.png</Link>
+    </Content>
+    <Content Include="..\Common\Resources\Images\RowAdd.png">
+      <Link>Resources\Images\RowAdd.png</Link>
+    </Content>
+    <Content Include="..\Common\Resources\Images\RowCopy.png">
+      <Link>Resources\Images\RowCopy.png</Link>
+    </Content>
+    <Content Include="..\Common\Resources\Images\RowDown.png">
+      <Link>Resources\Images\RowDown.png</Link>
+    </Content>
+    <Content Include="..\Common\Resources\Images\RowRemove.png">
+      <Link>Resources\Images\RowRemove.png</Link>
+    </Content>
+    <Content Include="..\Common\Resources\Images\RowUp.png">
+      <Link>Resources\Images\RowUp.png</Link>
+    </Content>
+    <EmbeddedResource Include="..\Common\Resources\XmlFiles\PopularSkinLinks.xml">
+      <Link>Resources\XmlFiles\PopularSkinLinks.xml</Link>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\BasicHome.png">
+      <Link>Resources\Images\TreeViewIcons\BasicHome.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\BD.png">
+      <Link>Resources\Images\TreeViewIcons\BD.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\DVD.png">
+      <Link>Resources\Images\TreeViewIcons\DVD.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\FileExplorer.png">
+      <Link>Resources\Images\TreeViewIcons\FileExplorer.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Fullscreen.png">
+      <Link>Resources\Images\TreeViewIcons\Fullscreen.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Games.png">
+      <Link>Resources\Images\TreeViewIcons\Games.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Home.png">
+      <Link>Resources\Images\TreeViewIcons\Home.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Htpcinfo.png">
+      <Link>Resources\Images\TreeViewIcons\Htpcinfo.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\IMDb-MP.png">
+      <Link>Resources\Images\TreeViewIcons\IMDb-MP.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\IMDb.png">
+      <Link>Resources\Images\TreeViewIcons\IMDb.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Internet.png">
+      <Link>Resources\Images\TreeViewIcons\Internet.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\iTunes.png">
+      <Link>Resources\Images\TreeViewIcons\iTunes.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\LastFM.png">
+      <Link>Resources\Images\TreeViewIcons\LastFM.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Movies.png">
+      <Link>Resources\Images\TreeViewIcons\Movies.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\MovingPictures.png">
+      <Link>Resources\Images\TreeViewIcons\MovingPictures.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Music.png">
+      <Link>Resources\Images\TreeViewIcons\Music.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\MusicPlaying.png">
+      <Link>Resources\Images\TreeViewIcons\MusicPlaying.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\MusicPlaylists.png">
+      <Link>Resources\Images\TreeViewIcons\MusicPlaylists.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\mvCentral.png">
+      <Link>Resources\Images\TreeViewIcons\mvCentral.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\MyFilms.png">
+      <Link>Resources\Images\TreeViewIcons\MyFilms.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\MyLyrics.png">
+      <Link>Resources\Images\TreeViewIcons\MyLyrics.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\News.png">
+      <Link>Resources\Images\TreeViewIcons\News.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\OnlineVideos.png">
+      <Link>Resources\Images\TreeViewIcons\OnlineVideos.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Pictures.png">
+      <Link>Resources\Images\TreeViewIcons\Pictures.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Plugins.png">
+      <Link>Resources\Images\TreeViewIcons\Plugins.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Radio.png">
+      <Link>Resources\Images\TreeViewIcons\Radio.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Settings.png">
+      <Link>Resources\Images\TreeViewIcons\Settings.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\ShowTimes.png">
+      <Link>Resources\Images\TreeViewIcons\ShowTimes.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Teletext.png">
+      <Link>Resources\Images\TreeViewIcons\Teletext.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Trailers.png">
+      <Link>Resources\Images\TreeViewIcons\Trailers.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Trakt.png">
+      <Link>Resources\Images\TreeViewIcons\Trakt.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\TV.png">
+      <Link>Resources\Images\TreeViewIcons\TV.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\TvGuide.png">
+      <Link>Resources\Images\TreeViewIcons\TvGuide.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\TvRecs.png">
+      <Link>Resources\Images\TreeViewIcons\TvRecs.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\TvSeries.png">
+      <Link>Resources\Images\TreeViewIcons\TvSeries.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Twitter.png">
+      <Link>Resources\Images\TreeViewIcons\Twitter.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Weather.png">
+      <Link>Resources\Images\TreeViewIcons\Weather.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\WeatherLite.png">
+      <Link>Resources\Images\TreeViewIcons\WeatherLite.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\Wikipedia.png">
+      <Link>Resources\Images\TreeViewIcons\Wikipedia.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\YouTube-MP.png">
+      <Link>Resources\Images\TreeViewIcons\YouTube-MP.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\YouTube.png">
+      <Link>Resources\Images\TreeViewIcons\YouTube.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\IMDb-MV.png">
+      <Link>Resources\Images\TreeViewIcons\IMDb-MV.png</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\Common\Resources\Images\TreeViewIcons\YouTube-MV.png">
+      <Link>Resources\Images\TreeViewIcons\YouTube-MV.png</Link>
+    </EmbeddedResource>
+    <Content Include="ExternalResources\Common.Utils.dll" />
+    <Content Include="ExternalResources\Core.dll" />
+    <Content Include="ExternalResources\Utils.dll" />
+    <Content Include="Resources\Images\ShortCuter.ico" />
+    <EmbeddedResource Include="Resources\Images\ShortCuterDisable.png" />
+    <EmbeddedResource Include="Resources\Images\ShortCuterEnable.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <ItemGroup>
+    <Reference Include="Common.Utils">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Common.Utils.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

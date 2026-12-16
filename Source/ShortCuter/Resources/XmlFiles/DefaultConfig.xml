@@ -1,0 +1,557 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ShortCuter>
+  <General>
+    <ForcingCapsLock>Off</ForcingCapsLock>
+    <ForcingNumLock>None</ForcingNumLock>
+    <RestoreOvr>0</RestoreOvr>
+  </General>
+  <Items>
+    <Item>
+      <Caption>Basic Home</Caption>
+      <Key>B</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>35</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>back.wav</SoundEffect>
+    </Item>
+    <Item>
+      <Caption>Home</Caption>
+      <Key>H</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>0</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>back.wav</SoundEffect>
+    </Item>
+    <Item>
+      <Caption>TV</Caption>
+      <Key>T</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>1</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>click.wav</SoundEffect>
+    </Item>
+    <Item>
+      <Caption>TV Fullscreen</Caption>
+      <Key>T</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>602</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>click.wav</SoundEffect>
+    </Item>
+    <Item>
+      <Caption>TV Guide</Caption>
+      <Key>T</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>600</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>click.wav</SoundEffect>
+    </Item>
+    <Item>
+      <Caption>Teletext</Caption>
+      <Key>S</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>7700</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>click.wav</SoundEffect>
+    </Item>
+    <Item>
+      <Caption>Teletext Fullscreen</Caption>
+      <Key>O</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>7701</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>click.wav</SoundEffect>
+    </Item>
+    <Item>
+      <Caption>Videos</Caption>
+      <Key>F</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>6</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>click.wav</SoundEffect>
+    </Item>
+    <Item>
+      <Caption>Video Fullscreen</Caption>
+      <Key>Z</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>2005</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>click.wav</SoundEffect>
+    </Item>
+    <Item>
+      <Caption>Radio</Caption>
+      <Key>R</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>30</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>click.wav</SoundEffect>
+    </Item>
+    <Item>
+      <Caption>Music</Caption>
+      <Key>M</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>501</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>click.wav</SoundEffect>
+    </Item>
+    <Item>
+      <Caption>Pictures</Caption>
+      <Key>X</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>2</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>click.wav</SoundEffect>
+    </Item>
+    <Item>
+      <Caption>Weather</Caption>
+      <Key>W</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>7977</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>click.wav</SoundEffect>
+    </Item>
+    <Item>
+      <Caption>TV Series</Caption>
+      <Key>U</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>9811</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>click.wav</SoundEffect>
+    </Item>
+    <Item>
+      <Caption>Moving Pictures</Caption>
+      <Key>Q</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>96742</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>click.wav</SoundEffect>
+    </Item>
+    <Item>
+      <Caption>DVD</Caption>
+      <Key>Y</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>3001</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>click.wav</SoundEffect>
+    </Item>
+    <Item>
+      <Caption>Skin Navigator</Caption>
+      <Key>N</Key>
+      <Ctrl>1</Ctrl>
+      <Alt>0</Alt>
+      <Shift>1</Shift>
+      <WindowID>-999</WindowID>
+      <LoadParameter />
+      <Return>0</Return>
+      <SoundEffect>click.wav</SoundEffect>
+    </Item>
+  </Items>
+  <Navigator>
+    <General>
+      <MenuHeader>Skin Navigator</MenuHeader>
+      <ShowSeparator>1</ShowSeparator>
+      <ShowNumbers>0</ShowNumbers>
+      <RemoveDuplicates>1</RemoveDuplicates>
+      <DialogType>DefaultDialog</DialogType>
+    </General>
+    <Items>
+      <Item>
+        <Caption>Generic</Caption>
+        <Windows />
+        <Destinations>
+          <Destination>
+            <Caption>BASIC HOME</Caption>
+            <WindowID>35</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\BasicHome.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>MOVIES</Caption>
+            <WindowID>96742</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\MovingPictures.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>TV</Caption>
+            <WindowID>1</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\TV.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>MUSIC</Caption>
+            <WindowID>501</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\Music.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>PICTURES</Caption>
+            <WindowID>2</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\Pictures.png</Icon>
+          </Destination>
+        </Destinations>
+      </Item>
+      <Item>
+        <Caption>Movies</Caption>
+        <Windows>
+          <Window>
+            <Caption>[ID=96742] MOVIES</Caption>
+            <WindowID>96742</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=6] VIDEOS</Caption>
+            <WindowID>6</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=7986] FILMS</Caption>
+            <WindowID>7986</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=25] VIDEOS (DB)</Caption>
+            <WindowID>25</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=4755] ONLINE VIDEOS</Caption>
+            <WindowID>4755</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=7111992] SHOWTIMES</Caption>
+            <WindowID>7111992</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=87258] TRAKT</Caption>
+            <WindowID>87258</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=703] VIDEO SETTINGS</Caption>
+            <WindowID>703</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=2005] VIDEOS FULLSCREEN</Caption>
+            <WindowID>2005</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=4758] ONLINE VIDEOS FULLSCREEN</Caption>
+            <WindowID>4758</WindowID>
+          </Window>
+        </Windows>
+        <Destinations>
+          <Destination>
+            <Caption>MOVIES</Caption>
+            <WindowID>96742</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\MovingPictures.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>VIDEOS</Caption>
+            <WindowID>6</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\Movies.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>FILMS</Caption>
+            <WindowID>7986</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\MyFilms.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>SHOWTIMES</Caption>
+            <WindowID>7111992</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\ShowTimes.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>TRAKT</Caption>
+            <WindowID>87258</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\Trakt.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>ONLINE VIDEOS</Caption>
+            <WindowID>4755</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\OnlineVideos.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>VIDEO SETTINGS</Caption>
+            <WindowID>703</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\Settings.png</Icon>
+          </Destination>
+        </Destinations>
+      </Item>
+      <Item>
+        <Caption>Trailers</Caption>
+        <Windows>
+          <Window>
+            <Caption>[ID=96742] MOVIES</Caption>
+            <WindowID>96742</WindowID>
+          </Window>
+        </Windows>
+        <Destinations>
+          <Destination>
+            <Caption>IMDB TRAILER</Caption>
+            <WindowID>4755</WindowID>
+            <LoadParameter>site:IMDb Movie Trailers|search:(#MovingPictures.SelectedMovie.imdb_id)|return:Locked</LoadParameter>
+            <Force>1</Force>
+            <Icon>ShortCuter\IMDb-MP.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>YOUTUBE TRAILER</Caption>
+            <WindowID>4755</WindowID>
+            <LoadParameter>site:YouTube|search:(#MovingPictures.SelectedMovie.title)|return:Locked</LoadParameter>
+            <Force>1</Force>
+            <Icon>ShortCuter\YouTube-MP.png</Icon>
+          </Destination>
+        </Destinations>
+      </Item>
+      <Item>
+        <Caption>TV</Caption>
+        <Windows>
+          <Window>
+            <Caption>[ID=1] TV</Caption>
+            <WindowID>1</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=9811] SERIES</Caption>
+            <WindowID>9811</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=603] TV RECS</Caption>
+            <WindowID>603</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=600] TV GUIDE</Caption>
+            <WindowID>600</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=7700] TELETEXT</Caption>
+            <WindowID>7700</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=700] TV SETTINGS</Caption>
+            <WindowID>700</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=602] TV FULLSCREEN</Caption>
+            <WindowID>602</WindowID>
+          </Window>
+        </Windows>
+        <Destinations>
+          <Destination>
+            <Caption>TV</Caption>
+            <WindowID>1</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\TV.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>SERIES</Caption>
+            <WindowID>9811</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\TvSeries.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>TV RECS</Caption>
+            <WindowID>603</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\TvRecs.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>TV GUIDE</Caption>
+            <WindowID>600</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\TvGuide.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>TELETEXT</Caption>
+            <WindowID>7700</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\Teletext.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>TV SETTINGS</Caption>
+            <WindowID>700</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\Settings.png</Icon>
+          </Destination>
+        </Destinations>
+      </Item>
+      <Item>
+        <Caption>Music</Caption>
+        <Windows>
+          <Window>
+            <Caption>[ID=501] MUSIC</Caption>
+            <WindowID>501</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=500] PLAYLISTS</Caption>
+            <WindowID>500</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=510] PLAYING NOW</Caption>
+            <WindowID>510</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=90478] LYRICS</Caption>
+            <WindowID>90478</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=504] MUSIC (DB)</Caption>
+            <WindowID>504</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=30] RADIO</Caption>
+            <WindowID>30</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=14] MUSIC SETTINGS</Caption>
+            <WindowID>14</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=511] MUSIC FULLSCREEN</Caption>
+            <WindowID>511</WindowID>
+          </Window>
+        </Windows>
+        <Destinations>
+          <Destination>
+            <Caption>MUSIC</Caption>
+            <WindowID>501</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\Music.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>PLAYLISTS</Caption>
+            <WindowID>500</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\MusicPlaylists.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>PLAYING NOW</Caption>
+            <WindowID>510</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\MusicPlaying.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>LYRICS</Caption>
+            <WindowID>90478</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\MyLyrics.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>RADIO</Caption>
+            <WindowID>30</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\Radio.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>MUSIC SETTINGS</Caption>
+            <WindowID>14</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\Settings.png</Icon>
+          </Destination>
+        </Destinations>
+      </Item>
+      <Item>
+        <Caption>Pictures</Caption>
+        <Windows>
+          <Window>
+            <Caption>[ID=2] PICTURES</Caption>
+            <WindowID>2</WindowID>
+          </Window>
+          <Window>
+            <Caption>[ID=12] PICTURE SETTINGS</Caption>
+            <WindowID>12</WindowID>
+          </Window>
+        </Windows>
+        <Destinations>
+          <Destination>
+            <Caption>PICTURES</Caption>
+            <WindowID>2</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\Pictures.png</Icon>
+          </Destination>
+          <Destination>
+            <Caption>PICTURE SETTINGS</Caption>
+            <WindowID>12</WindowID>
+            <LoadParameter />
+            <Force>0</Force>
+            <Icon>ShortCuter\Settings.png</Icon>
+          </Destination>
+        </Destinations>
+      </Item>
+    </Items>
+  </Navigator>
+</ShortCuter>

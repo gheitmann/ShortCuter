@@ -1,0 +1,193 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<window>
+  <id>2821976</id>
+  <defaultcontrol>0</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <width>2049</width>
+      <height>1152</height>
+      <texture>black.bmp</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>221</posX>
+      <posY>95</posY>
+      <width>1477</width>
+      <height>998</height>
+      <texture>context_background.png</texture>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>GFX-Heading "menu" text label</description>
+      <type>label</type>
+      <id>5</id>
+      <posX>370</posX>
+      <posY>135</posY>
+      <width>455</width>
+      <height>30</height>
+      <label>924</label>
+      <font>font9</font>
+      <textcolor>Black</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Heading text label</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>370</posX>
+      <posY>155</posY>
+      <width>600</width>
+      <height>30</height>
+      <label>181</label>
+      <font>font14tc</font>
+      <textcolor>ff181818</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Exit button</description>
+      <type>button</type>
+      <id>2</id>
+      <posX>1525</posX>
+      <posY>135</posY>
+      <width>105</width>
+      <height>60</height>
+      <textureFocus>dialogue_exit_focus.png</textureFocus>
+      <textureNoFocus>dialogue_exit_nofocus.png</textureNoFocus>
+      <label>-</label>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    
+    <control>
+      <type>group</type>
+      <description>list view group</description>
+      <visible>string.equals(#ShortCuter.Navigator.DialogView,List)</visible>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+      <control>
+        <description>links list</description>
+        <type>listcontrol</type>
+        <id>3</id>
+        <posX>580</posX>
+        <posY>225</posY>
+        <width>990</width>
+        <height>820</height>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <textYOff>11</textYOff>
+        <textXOff>90</textXOff>
+        <IconXOff>80</IconXOff>
+        <IconYOff>5</IconYOff>
+        <itemWidth>68</itemWidth>
+        <itemHeight>68</itemHeight>
+        <font>font18</font>
+        <textureHeight>79</textureHeight>
+        <textureFocus>list_sub_focus_arrow_large.png</textureFocus>
+        <textureNoFocus>list_sub_nofocus.png</textureNoFocus>
+        <spaceBetweenItems>0</spaceBetweenItems>
+        <remoteColor>#ColorOffline</remoteColor>
+        <playedColor>#ColorPlayed</playedColor>
+        <downloadColor>ff707070</downloadColor>
+        <spinPosX>1475</spinPosX>
+        <spinPosY>950</spinPosY>
+        <spinCanFocus>no</spinCanFocus>
+        <spinWidth>45</spinWidth>
+        <spinHeight>45</spinHeight>
+        <spinAlign>Right</spinAlign>
+        <spinColor>60ffffff</spinColor>
+      </control>
+      <control>
+        <description>selected icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>350</posX>
+        <posY>470</posY>
+        <width>200</width>
+        <height>200</height>
+        <texture>#ShortCuter.Navigator.SelectedIcon</texture>
+      </control>
+      <control>
+        <type>image</type>
+        <id>0</id>
+        <posX>338</posX>
+        <posY>459</posY>
+        <width>230</width>
+        <height>225</height>
+        <texture>music_filmstrip_frame.png</texture>
+        <visible>!string.equals(#ShortCuter.Navigator.SelectedIcon,)</visible>
+      </control>
+    </control>
+
+    <control>
+      <type>group</type>
+      <description>panel view group</description>
+      <visible>string.equals(#ShortCuter.Navigator.DialogView,Panel)</visible>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+      <control>
+        <description>links panel</description>
+        <type>thumbnailpanel</type>
+        <id>6</id>
+        <posX>370</posX>
+        <posY>240</posY>
+        <width>1400</width>
+        <height>725</height>
+        <scrollOffset>1</scrollOffset>
+        <onup>2</onup>
+        <ondown>2</ondown>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <itemWidthBig>245</itemWidthBig>
+        <itemHeightBig>240</itemHeightBig>
+        <thumbWidthBig>175</thumbWidthBig>
+        <thumbHeightBig>175</thumbHeightBig>
+        <textureWidthBig>195</textureWidthBig>
+        <textureHeightBig>195</textureHeightBig>
+        <thumbPosXBig>10</thumbPosXBig>
+        <thumbPosYBig>10</thumbPosYBig>
+        <thumbZoom>no</thumbZoom>
+        <enableFocusZoom>no</enableFocusZoom>
+        <unfocusedAlpha>120</unfocusedAlpha>
+        <hideUnfocusTexture>no</hideUnfocusTexture>
+        <renderFocusText>yes</renderFocusText>
+        <renderUnfocusText>yes</renderUnfocusText>
+        <imageFolder>-</imageFolder>
+        <imageFolderFocus>-</imageFolderFocus>
+        <textXOff>3</textXOff>
+        <textYOff>5</textYOff>
+        <showFrame>true</showFrame>
+        <frameNoFocus>mayacdborder.png</frameNoFocus>
+        <frameFocus>mayacdborder_focus.png</frameFocus>
+        <keepaspectratio>no</keepaspectratio>
+        <centered>yes</centered>
+        <spinPosX>1475</spinPosX>
+        <spinPosY>952</spinPosY>
+        <spinCanFocus>no</spinCanFocus>
+        <spinWidth>45</spinWidth>
+        <spinHeight>45</spinHeight>
+        <spinAlign>Right</spinAlign>
+        <spinColor>60ffffff</spinColor>
+      </control>
+    </control>
+
+    <control>
+      <description>skin navigator logo</description>
+      <type>image</type>
+      <id>10</id>
+      <posX>295</posX>
+      <posY>135</posY>
+      <width>60</width>
+      <height>60</height>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+  </controls>
+</window>

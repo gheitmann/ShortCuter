@@ -1,0 +1,217 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CustomMenu>
+  <Editor>
+    <ClearCache>1</ClearCache>
+    <CreateBackup>1</CreateBackup>
+  </Editor>
+  <General>
+    <ShowRSS>1</ShowRSS>
+    <ShowContextLabel>1</ShowContextLabel>
+    <BackgroundAnimated>1</BackgroundAnimated>
+    <ShowSubItemBackground>0</ShowSubItemBackground>
+    <DefaultItemIndex>2</DefaultItemIndex>
+    <MultiImageTime>15000</MultiImageTime>
+  </General>
+  <Items>
+    <Item>
+      <Context>VIEW YOUR</Context>
+      <Caption>PICTURES</Caption>
+      <XmlFile>mypics</XmlFile>
+      <Hyperlink>2</Hyperlink>
+      <HyperlinkParameter />
+      <BackgroundImage />
+      <BackgroundFolder>pictures</BackgroundFolder>
+      <FanartHandler />
+      <Icon />
+      <Overlay>LatestPictures</Overlay>
+    </Item>
+    <Item>
+      <Context>LISTEN TO</Context>
+      <Caption>MUSIC</Caption>
+      <XmlFile>mymusicsongs</XmlFile>
+      <Hyperlink>501</Hyperlink>
+      <HyperlinkParameter />
+      <BackgroundImage />
+      <BackgroundFolder>music</BackgroundFolder>
+      <FanartHandler />
+      <Icon />
+      <Overlay>LatestMusic</Overlay>
+      <SubItems>
+        <SubItem>
+          <Caption>PLAYLISTS</Caption>
+          <XmlFile>mymusicplaylist</XmlFile>
+          <Hyperlink>500</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_my music.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>PLAYING NOW</Caption>
+          <XmlFile>MyMusicPlayingNow</XmlFile>
+          <Hyperlink>510</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_my music.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>LYRICS</Caption>
+          <XmlFile>myLyrics</XmlFile>
+          <Hyperlink>90478</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_my lyrics.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>RADIO</Caption>
+          <XmlFile>myradio</XmlFile>
+          <Hyperlink>30</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_my radio.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+      </SubItems>
+    </Item>
+    <Item>
+      <Context>WATCH YOUR</Context>
+      <Caption>MOVIES</Caption>
+      <XmlFile>movingpictures</XmlFile>
+      <Hyperlink>96742</Hyperlink>
+      <HyperlinkParameter />
+      <BackgroundImage />
+      <BackgroundFolder>movies</BackgroundFolder>
+      <FanartHandler />
+      <Icon />
+      <Overlay>LatestMovingPictures</Overlay>
+      <SubItems>
+        <SubItem>
+          <Caption>TRAILERS</Caption>
+          <XmlFile>myonlinevideos</XmlFile>
+          <Hyperlink>4755</Hyperlink>
+          <HyperlinkParameter>site:iTunes Movie Trailers|return:Locked</HyperlinkParameter>
+          <BackgroundImage>hover_moving pictures.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>VIDEOS</Caption>
+          <XmlFile>myvideo</XmlFile>
+          <Hyperlink>6</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_my videos.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>ONLINE VIDEOS</Caption>
+          <XmlFile>myonlinevideos</XmlFile>
+          <Hyperlink>4755</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_OnlineVideos.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>SHOWTIMES</Caption>
+          <XmlFile>ShowTimesGUI</XmlFile>
+          <Hyperlink>7111992</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_ShowTimes.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+      </SubItems>
+    </Item>
+    <Item>
+      <Context>WATCH YOUR</Context>
+      <Caption>SERIES</Caption>
+      <XmlFile>TVSeries</XmlFile>
+      <Hyperlink>9811</Hyperlink>
+      <HyperlinkParameter />
+      <BackgroundImage />
+      <BackgroundFolder>TVSeries</BackgroundFolder>
+      <FanartHandler />
+      <Icon />
+      <Overlay>LatestSeries</Overlay>
+    </Item>
+    <Item>
+      <Context>WATCH</Context>
+      <Caption>TV</Caption>
+      <XmlFile>mytvhomeServer</XmlFile>
+      <Hyperlink>1</Hyperlink>
+      <HyperlinkParameter />
+      <BackgroundImage />
+      <BackgroundFolder>TV</BackgroundFolder>
+      <FanartHandler />
+      <Icon />
+      <Overlay>RecordedTV</Overlay>
+      <SubItems>
+        <SubItem>
+          <Caption>TV RECS</Caption>
+          <XmlFile>mytvrecordedtv</XmlFile>
+          <Hyperlink>603</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_my tv series.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>TV GUIDE</Caption>
+          <XmlFile>mytvguide</XmlFile>
+          <Hyperlink>600</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_my tv.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+      </SubItems>
+    </Item>
+    <Item>
+      <Context>CHECK THE</Context>
+      <Caption>WEATHER</Caption>
+      <XmlFile>WorldWeather</XmlFile>
+      <Hyperlink>7977</Hyperlink>
+      <HyperlinkParameter />
+      <BackgroundImage />
+      <BackgroundFolder>weatherbg</BackgroundFolder>
+      <FanartHandler />
+      <Icon />
+      <Overlay>WeatherPanelBig</Overlay>
+    </Item>
+    <Item>
+      <Context>BROWSE YOUR</Context>
+      <Caption>PLUGINS</Caption>
+      <XmlFile>myHomePlugIns</XmlFile>
+      <Hyperlink>34</Hyperlink>
+      <HyperlinkParameter />
+      <BackgroundImage />
+      <BackgroundFolder>plugins</BackgroundFolder>
+      <FanartHandler />
+      <Icon />
+      <Overlay />
+      <SubItems>
+        <SubItem>
+          <Caption>NEWS</Caption>
+          <XmlFile>infoservice.feeds</XmlFile>
+          <Hyperlink>16001</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_InfoService.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>SETTINGS</Caption>
+          <XmlFile>settings</XmlFile>
+          <Hyperlink>4</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_settings.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+      </SubItems>
+    </Item>
+    <Item>
+      <Context>CHECK</Context>
+      <Caption>HTPC INFO</Caption>
+      <XmlFile>HTPCInfo</XmlFile>
+      <Hyperlink>7972</Hyperlink>
+      <HyperlinkParameter />
+      <BackgroundImage>hover_htpcinfo.png</BackgroundImage>
+      <BackgroundFolder />
+      <FanartHandler />
+      <Icon />
+      <Overlay>HTPCInfo</Overlay>
+    </Item>
+  </Items>
+</CustomMenu>

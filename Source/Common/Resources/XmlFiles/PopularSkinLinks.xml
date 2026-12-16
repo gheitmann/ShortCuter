@@ -1,0 +1,837 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item>
+    <Context>GO TO</Context>
+    <Caption>BASIC HOME</Caption>
+    <XmlFile>BasicHome</XmlFile>
+    <WindowID>35</WindowID>
+    <LoadParameter></LoadParameter>
+    <BackgroundImage></BackgroundImage>
+    <BackgroundFolder></BackgroundFolder>
+    <FanartHandler></FanartHandler>
+    <Icon></Icon>
+    <Overlay></Overlay>
+    <IconList>BasicHome.png</IconList>
+    <Menu>False</Menu>
+    <SubItems>
+
+      <SubItem>
+        <Context>GO TO</Context>
+        <Caption>HOME</Caption>
+        <XmlFile>myHome</XmlFile>
+        <WindowID>0</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Home.png</IconList>
+        <Menu>False</Menu>
+      </SubItem>
+
+    </SubItems>
+  </Item>
+
+  <Item>
+    <Context>WATCH</Context>
+    <Caption>TV</Caption>
+    <XmlFile>mytvhomeServer</XmlFile>
+    <WindowID>1</WindowID>
+    <LoadParameter></LoadParameter>
+    <BackgroundImage></BackgroundImage>
+    <BackgroundFolder>TV</BackgroundFolder>
+    <FanartHandler></FanartHandler>
+    <Icon></Icon>
+    <Overlay></Overlay>
+    <IconList>TV.png</IconList>
+    <Menu>True</Menu>
+    <SubItems>
+
+      <SubItem>
+        <Context>WATCH YOUR</Context>
+        <Caption>SERIES</Caption>
+        <XmlFile>TVSeries</XmlFile>
+        <WindowID>9811</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder>TVSeries</BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>TvSeries.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>WATCH YOUR</Context>
+        <Caption>TV RECS</Caption>
+        <XmlFile>mytvrecordedtv</XmlFile>
+        <WindowID>603</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage>hover_my tv.png</BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>TvRecs.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>CHECK</Context>
+        <Caption>TV GUIDE</Caption>
+        <XmlFile>mytvguide</XmlFile>
+        <WindowID>600</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage>hover_my tv.png</BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>TvGuide.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>WATCH</Context>
+        <Caption>TELETEXT</Caption>
+        <XmlFile>myteletext</XmlFile>
+        <WindowID>7700</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage>hover_my tv.png</BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Teletext.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>WATCH</Context>
+        <Caption>TV FULLSCREEN</Caption>
+        <XmlFile>mytvFullScreen</XmlFile>
+        <WindowID>602</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Fullscreen.png</IconList>
+        <Menu>False</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>WATCH</Context>
+        <Caption>TELETEXT FULLSCREEN</Caption>
+        <XmlFile>myfsteletext</XmlFile>
+        <WindowID>7701</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Fullscreen.png</IconList>
+        <Menu>False</Menu>
+      </SubItem>
+      
+      <SubItem>
+        <Context>CONFIGURE</Context>
+        <Caption>TV SETTINGS</Caption>
+        <XmlFile>settings_tv</XmlFile>
+        <WindowID>700</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder>settings</BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Settings.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+    </SubItems>
+  </Item>
+
+  <Item>
+    <Context>WATCH YOUR</Context>
+    <Caption>VIDEOS</Caption>
+    <XmlFile>myvideo</XmlFile>
+    <WindowID>6</WindowID>
+    <LoadParameter></LoadParameter>
+    <BackgroundImage></BackgroundImage>
+    <BackgroundFolder>movies</BackgroundFolder>
+    <FanartHandler></FanartHandler>
+    <Icon></Icon>
+    <Overlay></Overlay>
+    <IconList>Movies.png</IconList>
+    <Menu>True</Menu>
+    <SubItems>
+
+      <SubItem>
+        <Context>WATCH YOUR</Context>
+        <Caption>MOVIES</Caption>
+        <XmlFile>movingpictures</XmlFile>
+        <WindowID>96742</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder>Film</BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>MovingPictures.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>WATCH YOUR</Context>
+        <Caption>FILMS</Caption>
+        <XmlFile>MyFilms</XmlFile>
+        <WindowID>7986</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder>movies</BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>MyFilms.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>WATCH</Context>
+        <Caption>TRAILERS (IMDb)</Caption>
+        <XmlFile>myonlinevideos</XmlFile>
+        <WindowID>4755</WindowID>
+        <LoadParameter>site:IMDb Movie Trailers|return:Locked</LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder>Trailers</BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>IMDb.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>WATCH</Context>
+        <Caption>TRAILERS (iTunes)</Caption>
+        <XmlFile>myonlinevideos</XmlFile>
+        <WindowID>4755</WindowID>
+        <LoadParameter>site:iTunes Movie Trailers|return:Locked</LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder>Trailers</BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>iTunes.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+
+      <SubItem>
+        <Context>WATCH YOUR</Context>
+        <Caption>VIDEOS (DB)</Caption>
+        <XmlFile>myvideoTitle</XmlFile>
+        <WindowID>25</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler>fh.movie.scraper</FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Movies.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>PLAY</Context>
+        <Caption>DVD</Caption>
+        <XmlFile>-</XmlFile>
+        <WindowID>3001</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler>fh.movie.userdef</FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>DVD.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+ 
+      <SubItem>
+        <Context>PLAY</Context>
+        <Caption>BLU-RAY</Caption>
+        <XmlFile>BluRayPlayerLauncher</XmlFile>
+        <WindowID>8080</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler>fh.movie.userdef</FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>BD.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>CHECK</Context>
+        <Caption>SHOWTIMES</Caption>
+        <XmlFile>ShowTimesGUI</XmlFile>
+        <WindowID>7111992</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder>Film</BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>ShowTimes.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>VIEW</Context>
+        <Caption>TRAKT</Caption>
+        <XmlFile>Trakt</XmlFile>
+        <WindowID>87258</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage>hover_trakt.png</BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Trakt.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>WATCH</Context>
+        <Caption>VIDEOS FULLSCREEN</Caption>
+        <XmlFile>videoFullScreen</XmlFile>
+        <WindowID>2005</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder>movies</BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Fullscreen.png</IconList>
+        <Menu>False</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>CONFIGURE</Context>
+        <Caption>VIDEO SETTINGS</Caption>
+        <XmlFile>settings_MyVideos</XmlFile>
+        <WindowID>703</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder>settings</BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Settings.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+    </SubItems>
+  </Item>
+
+  <Item>
+    <Context>WATCH</Context>
+    <Caption>TRAILERS (for the selected item)</Caption>
+    <XmlFile>-</XmlFile>
+    <WindowID>11899</WindowID>
+    <LoadParameter></LoadParameter>
+    <BackgroundImage></BackgroundImage>
+    <BackgroundFolder></BackgroundFolder>
+    <FanartHandler></FanartHandler>
+    <Icon></Icon>
+    <Overlay></Overlay>
+    <IconList>Trailers.png</IconList>
+    <Menu>False</Menu>
+    <SubItems>
+
+      <SubItem>
+        <Context>WATCH</Context>
+        <Caption>IMDB TRAILER (MovingPictures item)</Caption>
+        <XmlFile>myonlinevideos</XmlFile>
+        <WindowID>4755</WindowID>
+        <LoadParameter>site:IMDb Movie Trailers|search:(#MovingPictures.SelectedMovie.imdb_id)|return:Locked</LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>IMDb-MP.png</IconList>
+        <Menu>False</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>WATCH</Context>
+        <Caption>YOUTUBE TRAILER (MovingPictures item)</Caption>
+        <XmlFile>myonlinevideos</XmlFile>
+        <WindowID>4755</WindowID>
+        <LoadParameter>site:YouTube|search:(#MovingPictures.SelectedMovie.title)|return:Locked</LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>YouTube-MP.png</IconList>
+        <Menu>False</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>WATCH</Context>
+        <Caption>IMDB TRAILER (MyVideos item)</Caption>
+        <XmlFile>myonlinevideos</XmlFile>
+        <WindowID>4755</WindowID>
+        <LoadParameter>site:IMDb Movie Trailers|search:(#imdbnumber)|return:Locked</LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>IMDb-MV.png</IconList>
+        <Menu>False</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>WATCH</Context>
+        <Caption>YOUTUBE TRAILER (MyVideos item)</Caption>
+        <XmlFile>myonlinevideos</XmlFile>
+        <WindowID>4755</WindowID>
+        <LoadParameter>site:YouTube|search:(#selecteditem)|return:Locked</LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>YouTube-MV.png</IconList>
+        <Menu>False</Menu>
+      </SubItem>
+
+    </SubItems>
+  </Item>
+
+  <Item>
+    <Context>LISTEN TO</Context>
+    <Caption>MUSIC</Caption>
+    <XmlFile>mymusicsongs</XmlFile>
+    <WindowID>501</WindowID>
+    <LoadParameter></LoadParameter>
+    <BackgroundImage></BackgroundImage>
+    <BackgroundFolder>music</BackgroundFolder>
+    <FanartHandler></FanartHandler>
+    <Icon></Icon>
+    <Overlay></Overlay>
+    <IconList>Music.png</IconList>
+    <Menu>True</Menu>
+    <SubItems>
+
+      <SubItem>
+        <Context>LISTEN TO</Context>
+        <Caption>PLAYLISTS</Caption>
+        <XmlFile>mymusicplaylist</XmlFile>
+        <WindowID>500</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler>fh.music.userdef</FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>MusicPlaylists.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>MUSIC</Context>
+        <Caption>PLAYING NOW</Caption>
+        <XmlFile>MyMusicPlayingNow</XmlFile>
+        <WindowID>510</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage>hover_my music.png</BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>MusicPlaying.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>WATCH YOUR</Context>
+        <Caption>LYRICS</Caption>
+        <XmlFile>myLyrics</XmlFile>
+        <WindowID>90478</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage>hover_my lyrics.png</BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>MyLyrics.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>LISTEN TO</Context>
+        <Caption>MUSIC (DB)</Caption>
+        <XmlFile>mymusicgenres</XmlFile>
+        <WindowID>504</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler>fh.music.scraper</FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Music.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>LISTEN TO</Context>
+        <Caption>RADIO</Caption>
+        <XmlFile>myradio</XmlFile>
+        <WindowID>30</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage>hover_my radio.png</BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Radio.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>LISTEN TO</Context>
+        <Caption>LAST.FM</Caption>
+        <XmlFile>MyRadioLastFM</XmlFile>
+        <WindowID>7890</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler>fh.movie.userdef</FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>LastFM.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>WATCH</Context>
+        <Caption>MVCENTRAL</Caption>
+        <XmlFile>mvCentral</XmlFile>
+        <WindowID>112011</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder>music</BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>mvCentral.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>LISTEN TO</Context>
+        <Caption>MUSIC FULLSCREEN</Caption>
+        <XmlFile>musicFullScreen</XmlFile>
+        <WindowID>511</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder>music</BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Fullscreen.png</IconList>
+        <Menu>False</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>CONFIGURE</Context>
+        <Caption>MUSIC SETTINGS</Caption>
+        <XmlFile>settings_MyMusic</XmlFile>
+        <WindowID>14</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder>settings</BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Settings.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+    </SubItems>
+  </Item>
+
+  <Item>
+    <Context>VIEW YOUR</Context>
+    <Caption>PICTURES</Caption>
+    <XmlFile>mypics</XmlFile>
+    <WindowID>2</WindowID>
+    <LoadParameter></LoadParameter>
+    <BackgroundImage></BackgroundImage>
+    <BackgroundFolder>pictures</BackgroundFolder>
+    <FanartHandler></FanartHandler>
+    <Icon></Icon>
+    <Overlay></Overlay>
+    <IconList>Pictures.png</IconList>
+    <Menu>True</Menu>
+    <SubItems>
+
+      <SubItem>
+        <Context>CONFIGURE</Context>
+        <Caption>PICTURE SETTINGS</Caption>
+        <XmlFile>settings_MyPictures</XmlFile>
+        <WindowID>12</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder>settings</BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Settings.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+    </SubItems>
+  </Item>
+
+  <Item>
+    <Context>CHECK THE</Context>
+    <Caption>WEATHER</Caption>
+    <XmlFile>WorldWeather</XmlFile>
+    <WindowID>7977</WindowID>
+    <LoadParameter></LoadParameter>
+    <BackgroundImage></BackgroundImage>
+    <BackgroundFolder>weatherbg</BackgroundFolder>
+    <FanartHandler></FanartHandler>
+    <Icon></Icon>
+    <Overlay>WeatherPanelBig</Overlay>
+    <IconList>Weather.png</IconList>
+    <Menu>True</Menu>
+    <SubItems>
+
+      <SubItem>
+        <Context>CHECK THE</Context>
+        <Caption>WEATHER (LITE)</Caption>
+        <XmlFile>WorldWeatherLite</XmlFile>
+        <WindowID>79770</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder>weatherbg</BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay>WeatherPanelBig</Overlay>
+        <IconList>WeatherLite.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+    </SubItems>
+  </Item>
+
+  <Item>
+    <Context>CHECK</Context>
+    <Caption>INTERNET</Caption>
+    <XmlFile>browsetheweb</XmlFile>
+    <WindowID>54537689</WindowID>
+    <LoadParameter></LoadParameter>
+    <BackgroundImage>hover_webbrowser.png</BackgroundImage>
+    <BackgroundFolder></BackgroundFolder>
+    <FanartHandler></FanartHandler>
+    <Icon></Icon>
+    <Overlay></Overlay>
+    <IconList>Internet.png</IconList>
+    <Menu>True</Menu>
+    <SubItems>
+
+      <SubItem>
+        <Context>WATCH YOUR</Context>
+        <Caption>ONLINE VIDEOS</Caption>
+        <XmlFile>myonlinevideos</XmlFile>
+        <WindowID>4755</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage>hover_OnlineVideos.png</BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>OnlineVideos.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>WATCH</Context>
+        <Caption>ONLINE VIDEOS FULLSCREEN</Caption>
+        <XmlFile>myonlinevideosFullScreen</XmlFile>
+        <WindowID>4758</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage>hover_OnlineVideos.png</BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Fullscreen.png</IconList>
+        <Menu>False</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>WATCH</Context>
+        <Caption>YOUTUBE</Caption>
+        <XmlFile>myonlinevideos</XmlFile>
+        <WindowID>4755</WindowID>
+        <LoadParameter>site:YouTube|return:Locked</LoadParameter>
+        <BackgroundImage>hover_OnlineVideos.png</BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>YouTube.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>SEARCH</Context>
+        <Caption>WIKIPEDIA</Caption>
+        <XmlFile>wikipedia</XmlFile>
+        <WindowID>4711</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage>hover_wikipedia.png</BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Wikipedia.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>READ THE</Context>
+        <Caption>NEWS</Caption>
+        <XmlFile>infoservice.feeds</XmlFile>
+        <WindowID>16001</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage>hover_InfoService.png</BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>News.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>CHECK</Context>
+        <Caption>TWITTER</Caption>
+        <XmlFile>infoservice.twitter</XmlFile>
+        <WindowID>16003</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage>hover_InfoService.png</BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Twitter.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+    </SubItems>
+  </Item>
+
+  <Item>
+    <Context>BROWSE YOUR</Context>
+    <Caption>PLUGINS</Caption>
+    <XmlFile>myHomePlugIns</XmlFile>
+    <WindowID>34</WindowID>
+    <LoadParameter></LoadParameter>
+    <BackgroundImage></BackgroundImage>
+    <BackgroundFolder>plugins</BackgroundFolder>
+    <FanartHandler></FanartHandler>
+    <Icon></Icon>
+    <Overlay></Overlay>
+    <IconList>Plugins.png</IconList>
+    <Menu>True</Menu>
+    <SubItems>
+
+      <SubItem>
+        <Context>CHECK</Context>
+        <Caption>HTPC INFO</Caption>
+        <XmlFile>HTPCInfo</XmlFile>
+        <WindowID>7972</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage>hover_htpcinfo.png</BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>HtpcInfo.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>PLAY YOUR</Context>
+        <Caption>GAMES</Caption>
+        <XmlFile>myEmulators</XmlFile>
+        <WindowID>2497</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage>hover_tetris.png</BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Games.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context></Context>
+        <Caption>FILE EXPLORER</Caption>
+        <XmlFile>File Explorer_main</XmlFile>
+        <WindowID>557311</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage>hover_File Explorer.png</BackgroundImage>
+        <BackgroundFolder></BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>FileExplorer.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+
+      <SubItem>
+        <Context>CONFIGURE</Context>
+        <Caption>SETTINGS</Caption>
+        <XmlFile>settings</XmlFile>
+        <WindowID>4</WindowID>
+        <LoadParameter></LoadParameter>
+        <BackgroundImage></BackgroundImage>
+        <BackgroundFolder>settings</BackgroundFolder>
+        <FanartHandler></FanartHandler>
+        <Icon></Icon>
+        <Overlay></Overlay>
+        <IconList>Settings.png</IconList>
+        <Menu>True</Menu>
+      </SubItem>
+      
+    </SubItems>
+  </Item>
+</Items>
+
+
+
+
+
+
+ 
+
+ 
+
+
+

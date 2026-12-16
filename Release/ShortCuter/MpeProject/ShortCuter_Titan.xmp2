@@ -1,0 +1,569 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PackageClass xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Version>2.0</Version>
+  <Groups>
+    <Items>
+      <GroupItem Name="Default">
+        <ParentGroup />
+        <DisplayName>Default</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>ShortCuter plugin and Titan skin icons</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\ShortCuter.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{45dcf670-fd5b-460f-aa70-979e03ad834d}-ShortCuter.dll</ZipFileName>
+              <DestinationFilename>%Plugins%\Windows\ShortCuter.dll</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Skin\Titan\ShortCuter.Navigator.DialogMenu.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9e0634a7-5db1-4273-bf4e-eadda1c210f4}-ShortCuter.Navigator.DialogMenu.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\ShortCuter.Navigator.DialogMenu.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\BD.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{047c1d6c-644c-4385-b875-50c1cb86cd46}-BD.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\BD.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\BasicHome.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e804208e-3648-49f8-af82-1b7b816d4da1}-BasicHome.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\BasicHome.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\DVD.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6d08af6b-87e8-4fe6-9fbb-5d32ed323980}-DVD.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\DVD.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\FileExplorer.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6e9fa196-cd20-4953-8b83-802e7a2f3268}-FileExplorer.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\FileExplorer.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Fullscreen.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b67ed266-d81a-4035-b6d5-997887552829}-Fullscreen.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Fullscreen.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Games.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d81c48b8-80b8-4f37-8f85-6c260d3de0a8}-Games.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Games.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Home.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5509a2b9-a0f4-4004-abf9-17d4539eb03c}-Home.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Home.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Htpcinfo.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0a473d76-8ebe-4cb7-86a2-641fd2d01e8e}-Htpcinfo.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Htpcinfo.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb-MP.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{604e14fb-0569-413e-a1a4-5c03afb8435b}-IMDb-MP.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\IMDb-MP.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb-MV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{91456205-9c90-40a5-982c-331452bf9452}-IMDb-MV.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\IMDb-MV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{39f35cd1-e782-4fdc-af8b-c15080c65dbd}-IMDb.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\IMDb.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Internet.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8668e05b-3d55-4c4e-a295-c4ee30492dc6}-Internet.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Internet.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\LastFM.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{31817fa2-2a2a-4889-a3f2-d091898bafec}-LastFM.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\LastFM.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Movies.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c4e2ea3e-bc0c-4396-a44f-439064f9593e}-Movies.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Movies.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MovingPictures.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7a628ebf-b87e-48e3-a7b9-937ede6f0be8}-MovingPictures.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\MovingPictures.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Music.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{01a42aa3-1971-438f-b27e-3f1a1082994c}-Music.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Music.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MusicPlaying.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bb49fde5-f015-4ac3-abd1-c2769b265295}-MusicPlaying.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\MusicPlaying.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MusicPlaylists.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{65c26789-2b38-42a1-9e60-cd99bce8bbe7}-MusicPlaylists.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\MusicPlaylists.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MyFilms.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{112bf057-79a5-4ac6-a2e2-b34c24cc23a0}-MyFilms.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\MyFilms.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MyLyrics.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{57740125-8e09-481d-b3a3-07c96dbee3a3}-MyLyrics.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\MyLyrics.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\News.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{44bb090e-e6dc-4cba-871b-95861cfaca31}-News.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\News.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\OnlineVideos.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{29c88d01-f480-422b-89aa-c68563043f2a}-OnlineVideos.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\OnlineVideos.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Pictures.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bd0fe8c7-d1f2-45b0-b463-b00083daecd4}-Pictures.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Pictures.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Plugins.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{617cd494-b98e-44d8-8773-e5f7db43601e}-Plugins.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Plugins.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Radio.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bd566b80-01b7-41be-8834-4cb26fa9bdb1}-Radio.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Radio.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Settings.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f14aeb9a-6dc7-4cb4-abd2-fa60cc3fe212}-Settings.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Settings.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\ShowTimes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cee2492c-bc2d-4c41-a3ba-56078d40a07b}-ShowTimes.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\ShowTimes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b4535c17-f72e-4855-89ca-b8fceb9f14b4}-TV.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\TV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Teletext.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1a39d6a8-8e5a-4635-a1b4-13860e34fbdf}-Teletext.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Teletext.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Trailers.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{586d7ce0-9eca-4263-942f-de160ba82551}-Trailers.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Trailers.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Trakt.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6a7a7d4e-d8f2-49c5-9100-1f9199aae5e2}-Trakt.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Trakt.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvGuide.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{503fa02d-5115-41b9-b1f7-4612f9722b77}-TvGuide.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\TvGuide.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvRecs.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cac8d9c0-60ee-4a56-a2fc-1be85de402ec}-TvRecs.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\TvRecs.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvSeries.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{57b76531-1716-46e6-8ef8-94922d3bf3a4}-TvSeries.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\TvSeries.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Twitter.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8a41400e-225e-4af7-b773-7c115bef9462}-Twitter.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Twitter.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Weather.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{38e63093-ca37-4636-b041-973f809d0e9d}-Weather.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Weather.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\WeatherLite.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3eae98e2-7b65-4ff5-9c51-ed095e89c403}-WeatherLite.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\WeatherLite.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Wikipedia.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{12f834ba-1eb9-4d9a-92d3-2eb540d39544}-Wikipedia.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Wikipedia.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube-MP.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f98b9f58-6fd9-4477-8be1-43831ccb9037}-YouTube-MP.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\YouTube-MP.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube-MV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d8c13117-ff60-4312-9058-281e43776977}-YouTube-MV.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\YouTube-MV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{860cdb55-1924-42cf-894c-891f2badd48c}-YouTube.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\YouTube.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\iTunes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{033f1c26-95c5-4d91-ba90-9f86099d0094}-iTunes.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\iTunes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\mvCentral.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{471a795a-39c6-468a-b202-797e999b7ee3}-mvCentral.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\mvCentral.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+    </Items>
+  </Groups>
+  <Sections>
+    <Items>
+      <SectionItem Guid="950f0bd4-b21d-4cfb-b5ee-8d12d0129679" Name="Welcome Screen" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>Welcome to the Extension Installer for [Name]</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Description">
+              <Value>This will install [Name] version [Version] on your computer.
+It is recommended that you close all other applications before continuing.
+Click Next to continue or Cancel to exit Setup.
+
+Best Regards
+ajs</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Welcome Screen</PanelName>
+        <WizardButtonsEnum>NextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="ea79a142-a7c9-4530-b7a8-d3eac63eef42" Name="Install Section" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value>Installing the [Name] extension...</Value>
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="" Condition="None">
+              <Params>
+                <Items />
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+          </Items>
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Install Section</PanelName>
+        <WizardButtonsEnum>Next</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="e4d0d8f2-ad3d-4036-a846-cb0122f99fd8" Name="Setup Complete" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>The Extension Installer Wizard has successfully installed [Name].</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Show radio buttons">
+              <Value />
+              <ValueType>Bool</ValueType>
+              <Description>Use radiobutton in place of combobox</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Setup Complete</PanelName>
+        <WizardButtonsEnum>Finish</WizardButtonsEnum>
+      </SectionItem>
+    </Items>
+  </Sections>
+  <Dependencies>
+    <Items>
+      <DependencyItem>
+        <Type>MediaPortal</Type>
+        <Id />
+        <MinVersion>
+          <Major>*</Major>
+          <Minor>*</Minor>
+          <Build>*</Build>
+          <Revision>*</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>*</Major>
+          <Minor>*</Minor>
+          <Build>*</Build>
+          <Revision>*</Revision>
+        </MaxVersion>
+        <WarnOnly>false</WarnOnly>
+        <Message />
+        <Name>MediaPortal</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+      <DependencyItem>
+        <Type>Skin</Type>
+        <Id />
+        <MinVersion>
+          <Major>1</Major>
+          <Minor>4</Minor>
+          <Build>0</Build>
+          <Revision>0</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>1</Major>
+          <Minor>4</Minor>
+          <Build>0</Build>
+          <Revision>0</Revision>
+        </MaxVersion>
+        <WarnOnly>true</WarnOnly>
+        <Message>Requires Skin version 1.4.0.0 to 1.4.0.0.</Message>
+        <Name>Skin</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+      <DependencyItem>
+        <Type>Installer</Type>
+        <Id />
+        <MinVersion>
+          <Major>1</Major>
+          <Minor>9</Minor>
+          <Build>0</Build>
+          <Revision>0</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>1</Major>
+          <Minor>99</Minor>
+          <Build>999</Build>
+          <Revision>999</Revision>
+        </MaxVersion>
+        <WarnOnly>true</WarnOnly>
+        <Message>Requires Installer version 1.9.0.0 to 1.99.999.999</Message>
+        <Name>Installer</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+    </Items>
+  </Dependencies>
+  <PluginDependencies>
+    <Items />
+  </PluginDependencies>
+  <GeneralInfo>
+    <Name>ShortCuter</Name>
+    <Id>c8ba32fe-e841-4971-aa08-90b3270a1a45</Id>
+    <Author>MediaPortal community</Author>
+    <HomePage />
+    <ForumPage />
+    <UpdateUrl />
+    <Version>
+      <Major>2</Major>
+      <Minor>1</Minor>
+      <Build>3</Build>
+      <Revision>0</Revision>
+    </Version>
+    <ExtensionDescription>ShortCuter navigation shortcut plugin for MediaPortal.</ExtensionDescription>
+    <VersionDescription>MediaPortal 1.39 port (AnyCPU, Titan skin icons).</VersionDescription>
+    <DevelopmentStatus>Stable</DevelopmentStatus>
+    <OnlineLocation />
+    <ReleaseDate>2026-12-16T03:11:56</ReleaseDate>
+    <Tags>shortcut, navigation</Tags>
+    <PlatformCompatibility>AnyCPU</PlatformCompatibility>
+    <Location>C:\OpenCode\SPlugins\src\ShortCuter&amp;SkinEditor\Release\ShortCuter\MpeProject\ShortCuter.mpe1</Location>
+    <Params>
+      <Items>
+        <SectionParam Name="Icon">
+          <Value />
+          <ValueType>File</ValueType>
+          <Description>The icon file of the package (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Online Icon">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>The icon file of the package stored online (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Configuration file">
+          <Value />
+          <ValueType>Template</ValueType>
+          <Description>The file used to configure the extension.
+ If have .exe extension the will be executed
+ If have .dll extension used like MP plugin configuration</Description>
+        </SectionParam>
+        <SectionParam Name="Online Screenshots">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>Online stored screenshot urls separated by ; </Description>
+        </SectionParam>
+        <SectionParam Name="Force to uninstall on update">
+          <Value>YES</Value>
+          <ValueType>Bool</ValueType>
+          <Description>Show dialog and force to uninstall previous version when updating an extension. Should only be disabled if you are using an NSIS/MSI installer.</Description>
+        </SectionParam>
+      </Items>
+    </Params>
+  </GeneralInfo>
+  <ProjectSettings>
+    <FolderGroups>
+      </FolderGroups>
+    <ProjectFilename>SpectrumAnalyzer.xmp2</ProjectFilename>
+    <UpdatePath1>SpectrumAnalyzer.xml</UpdatePath1>
+    <UpdatePath2 />
+    <UpdatePath3 />
+  </ProjectSettings>
+  <IsSkin>false</IsSkin>
+</PackageClass>

@@ -1,0 +1,72 @@
+- V2.1.3    (02/01/2015)
+
+  > correct forcing Caps-Lock & Num-Lock at start-up
+  > management restore forcing when MP closed
+
+
+- V2.1.2    (02/01/2015)
+
+  > stop RawInput message only if event is handled
+    (needed for compatibility with generic HID)
+
+
+- V2.1.1    (01/12/2015)
+
+  > removed Visual Basic Power Pack controls
+  > small graphical improvements
+
+
+- V2.1.0    (01/10/2015)
+
+  > implemented Skin Navigator function
+  > sound effects are disabling when the MP player is active
+  > change method to intercept modifier keys (Ctrl-Alt-Shift)
+    [needed for some applications that emulate keyboard (HIP/..)]
+
+
+- V2.0.6    (01/17/2014)
+
+  > full forcing Caps-Lock & Num-Lock at start-up
+  > improving the shortcut key assignment
+  > management cyclical shotcuts (multi destinations)
+  > management toggle shortcuts (go to previous window if already at destination)
+  > add clone shortcut command
+
+
+- V2.0.5    (12/06/2013)
+
+  > add overrides at start-up (reset CapsLock & NumLock)
+
+
+- V2.0.4    (11/29/2013)
+
+  > correct internet browser link in treeview
+    the correct file is BrowseTheWeb.xml, ID=54537689
+
+
+- V2.0.3    (11/26/2013)
+
+  > implemented GuiProperties read and replace them with its value in Load Parameter
+  > support for the new Trailers plugin released by ltfearme
+  > add "Trailer for selected item" section in treeview of the most popular links
+
+
+- V2.0.2    (11/01/2013)
+
+  > enabled shortcut without modifiers (like plugin V1)
+
+
+- V2.0.1    (10/24/2013)
+
+  > inserted skin links treeview display, to facilitate the search of the elements
+  > fixed bug in moving lines with hook active
+  > added button to save settings without exiting the page
+  > implemented control unsaved settings when closing form
+  > request confirmation with reset configuration
+  > improved display changes in the gridview
+  > automatic backup configuration file (ShortCuter.xml.old) during installation
+
+
+- V2.0.0    (10/01/2013)
+
+  Initial release: the old plugin has been completely rewritten

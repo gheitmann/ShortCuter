@@ -1,0 +1,232 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>2821976</id>
+  <defaultcontrol>0</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>black.png</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+      <animation effect="fade" time="200">windowopen</animation>
+      <animation effect="fade" time="400">windowclose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>150</posX>
+      <posY>150</posY>
+      <width>1268</width>
+      <height>55</height>
+      <texture>dialogmenutop.png</texture>
+      <animation effect="zoom" start="10,10" end="100,100" center="640,360" time="300">WindowOpen</animation>
+      <animation effect="slide" time="300" start="-1050,-1050">windowopen</animation>
+      <animation effect="slide" time="300" end="-1050,-1050">windowclose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>150</posX>
+      <posY>205</posY>
+      <width>1268</width>
+      <height>799</height>
+      <texture>dialogmenumiddle.png</texture>
+      <animation effect="zoom" start="10,10" end="100,100" center="640,360" time="300">WindowOpen</animation>
+      <animation effect="slide" time="300" start="-1050,-1050">windowopen</animation>
+      <animation effect="slide" time="300" end="-1050,-1050">windowclose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>150</posX>
+      <posY>1004</posY>
+      <width>1268</width>
+      <height>18</height>
+      <texture>dialogmenubottom.png</texture>
+      <animation effect="zoom" start="10,10" end="100,100" center="640,360" time="300">WindowOpen</animation>
+      <animation effect="slide" time="300" start="-1050,-1050">windowopen</animation>
+      <animation effect="slide" time="300" end="-1050,-1050">windowclose</animation>
+    </control>
+    <control>
+      <description>GFX-Heading "menu" text label</description>
+      <type>label</type>
+      <id>5</id>
+      <posX>210</posX>
+      <posY>160</posY>
+      <width>1268</width>
+      <label>924</label>
+      <font>mediastream9</font>
+      <textcolor>FF025984</textcolor>
+      <align>left</align>
+      <animation effect="zoom" start="10,10" end="100,100" center="640,360" time="300">WindowOpen</animation>
+      <animation effect="slide" time="300" start="-1050,-1050">windowopen</animation>
+      <animation effect="slide" time="300" end="-1050,-1050">windowclose</animation>
+    </control>
+    <control>
+      <description>Heading text label</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>210</posX>
+      <posY>175</posY>
+      <width>1268</width>
+      <label>181</label>
+      <font>mediastream12tc</font>
+      <align>left</align>
+      <textcolor>White</textcolor>
+      <animation effect="zoom" start="10,10" end="100,100" center="640,360" time="300">WindowOpen</animation>
+      <animation effect="slide" time="300" start="-1050,-1050">windowopen</animation>
+      <animation effect="slide" time="300" end="-1050,-1050">windowclose</animation>
+    </control>
+    <control>
+      <description>Exit button</description>
+      <type>button</type>
+      <id>2</id>
+      <posX>1370</posX>
+      <posY>165</posY>
+      <width>37</width>
+      <height>37</height>
+      <textureFocus>button_close_focus.png</textureFocus>
+      <textureNoFocus>button_close_nofocus.png</textureNoFocus>
+      <label>-</label>
+      <animation effect="zoom" start="10,10" end="100,100" center="640,360" time="300">WindowOpen</animation>
+      <animation effect="slide" time="300" start="-1050,-1050">windowopen</animation>
+      <animation effect="slide" time="300" end="-1050,-1050">windowclose</animation>
+    </control>
+
+    <control>
+      <type>group</type>
+      <description>list view group</description>
+      <visible>string.equals(#ShortCuter.Navigator.DialogView,List)</visible>
+      <animation effect="zoom" start="10,10" end="100,100" center="640,360" time="300">WindowOpen</animation>
+      <animation effect="slide" time="300" start="-1050,-1050">windowopen</animation>
+      <animation effect="slide" time="300" end="-1050,-1050">windowclose</animation>
+      <control>
+        <description>links list</description>
+        <type>listcontrol</type>
+        <id>3</id>
+        <posX>453</posX>
+        <posY>240</posY>
+        <width>950</width>
+        <height>795</height>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <textYOff>15</textYOff>
+        <textXOff>30</textXOff>
+        <IconXOff>20</IconXOff>
+        <IconYOff>5</IconYOff>
+        <itemWidth>68</itemWidth>
+        <itemHeight>68</itemHeight>
+        <font>mediastream12c</font>
+        <textureHeight>79</textureHeight>
+        <textureFocus>dialogmenubutton.png</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <spaceBetweenItems>0</spaceBetweenItems>
+        <remoteColor>#ColorOffline</remoteColor>
+        <playedColor>#ColorPlayed</playedColor>
+        <downloadColor>ff707070</downloadColor>
+        <spinPosX>1400</spinPosX>
+        <spinPosY>980</spinPosY>
+        <spinCanFocus>no</spinCanFocus>
+        <spinWidth>45</spinWidth>
+        <spinHeight>45</spinHeight>
+        <spinAlign>Right</spinAlign>
+        <spinColor>60ffffff</spinColor>
+        <textureUp>-</textureUp>
+        <textureDown>-</textureDown>
+        <textureUpFocus>-</textureUpFocus>
+        <textureDownFocus>-</textureDownFocus>
+      </control>
+      <control>
+        <description>selected icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>184</posX>
+        <posY>472</posY>
+        <width>245</width>
+        <height>245</height>
+        <texture>#ShortCuter.Navigator.SelectedIcon</texture>
+      </control>
+      <control>
+        <type>image</type>
+        <id>0</id>
+        <posX>170</posX>
+        <posY>460</posY>
+        <width>280</width>
+        <height>273</height>
+        <texture>music_filmstrip_frame.png</texture>
+        <visible>!string.equals(#ShortCuter.Navigator.SelectedIcon,)</visible>
+      </control>
+    </control>
+    
+    <control>
+      <type>group</type>
+      <description>panel view group</description>
+      <visible>string.equals(#ShortCuter.Navigator.DialogView,Panel)</visible>
+      <animation effect="zoom" start="10,10" end="100,100" center="640,360" time="300">WindowOpen</animation>
+      <animation effect="slide" time="300" start="-1050,-1050">windowopen</animation>
+      <animation effect="slide" time="300" end="-1050,-1050">windowclose</animation>
+      <control>
+        <description>links panel</description>
+        <type>thumbnailpanel</type>
+        <id>6</id>
+        <posX>200</posX>
+        <posY>230</posY>
+        <width>1300</width>
+        <height>1000</height>
+        <scrollOffset>1</scrollOffset>
+        <onup>2</onup>
+        <ondown>2</ondown>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <itemWidthBig>245</itemWidthBig>
+        <itemHeightBig>260</itemHeightBig>
+        <thumbWidthBig>162</thumbWidthBig>
+        <thumbHeightBig>162</thumbHeightBig>
+        <textureWidthBig>185</textureWidthBig>
+        <textureHeightBig>180</textureHeightBig>
+        <thumbPosXBig>9</thumbPosXBig>
+        <thumbPosYBig>8</thumbPosYBig>
+        <unfocusedAlpha>120</unfocusedAlpha>
+        <hideUnfocusTexture>no</hideUnfocusTexture>
+        <renderFocusText>yes</renderFocusText>
+        <renderUnfocusText>yes</renderUnfocusText>
+        <imageFolder>-</imageFolder>
+        <imageFolderFocus>-</imageFolderFocus>
+        <textXOff>3</textXOff>
+        <textYOff>5</textYOff>
+        <showFrame>true</showFrame>
+        <frameNoFocus>-</frameNoFocus>
+        <frameFocus>music_filmstrip_frame.png</frameFocus>
+        <keepaspectratio>yes</keepaspectratio>
+        <centered>yes</centered>
+        <spinPosX>1400</spinPosX>
+        <spinPosY>980</spinPosY>
+        <spinCanFocus>no</spinCanFocus>
+        <spinWidth>45</spinWidth>
+        <spinHeight>45</spinHeight>
+        <spinAlign>Right</spinAlign>
+        <spinColor>60ffffff</spinColor>
+        <textureUp>-</textureUp>
+        <textureDown>-</textureDown>
+        <textureUpFocus>-</textureUpFocus>
+        <textureDownFocus>-</textureDownFocus>
+      </control>
+    </control>
+    
+    <control>
+      <description>skin navigator logo</description>
+      <type>image</type>
+      <id>10</id>
+      <posX>153</posX>
+      <posY>154</posY>
+      <width>50</width>
+      <height>50</height>
+      <animation effect="zoom" start="10,10" end="100,100" center="640,360" time="300">WindowOpen</animation>
+      <animation effect="slide" time="300" start="-1050,-1050">windowopen</animation>
+      <animation effect="slide" time="300" end="-1050,-1050">windowclose</animation>
+    </control>
+  </controls>
+</window>

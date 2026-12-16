@@ -1,0 +1,2750 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackageClass xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Version>2.0</Version>
+  <Groups>
+    <Items>
+      <GroupItem Name="Binaries">
+        <ParentGroup />
+        <DisplayName>Binaries</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Binaries</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>Files\ShortCuter.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1beec201-5831-47af-a4f5-9be7622a78a3}-ShortCuter.dll</ZipFileName>
+              <DestinationFilename>%Plugins%\windows\ShortCuter.dll</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="Configuration">
+        <ParentGroup />
+        <DisplayName>Check plugin configuration</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Launch ShortCut'er configuration</Description>
+        <Files>
+          <Items />
+        </Files>
+      </GroupItem>
+      <GroupItem Name="DefaultSkin">
+        <ParentGroup />
+        <DisplayName>Default Skin</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Default Skin (4:3) for Navigator dialog</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\BasicHome.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8451b7f5-d3ca-47d9-a1ae-c968935fc714}-BasicHome.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\BasicHome.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\BD.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b0a026f9-c944-4bc0-99da-47a5054e4a23}-BD.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\BD.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\DVD.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{32b6a08c-7b5f-42a9-b662-12119eb41fb5}-DVD.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\DVD.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\FileExplorer.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{43d9df39-e8ad-46c1-8e61-fc1b6ff9255e}-FileExplorer.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\FileExplorer.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Fullscreen.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{88ec7902-3fa7-4961-b2c9-5a3926ea7e06}-Fullscreen.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Fullscreen.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Games.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{90bcb4af-d618-418e-b2be-9bc0327c66a3}-Games.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Games.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Home.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ce46b0e5-1f75-43bc-9940-a3e122e9a616}-Home.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Home.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Htpcinfo.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{dac1b535-80a9-4345-9417-e3e4bd21f72e}-Htpcinfo.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Htpcinfo.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cd8d58cd-79ff-4bc2-af4d-7fec23f12780}-IMDb.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\IMDb.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb-MP.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9bfedf73-807a-481b-8e52-af01a2884a7b}-IMDb-MP.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\IMDb-MP.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb-MV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b7a8ef9e-739f-4492-91ce-5f8821fd1c04}-IMDb-MV.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\IMDb-MV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Internet.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{16fc28c8-c395-4a19-9593-0985612bb12c}-Internet.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Internet.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\iTunes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{35b182f5-11f1-451e-b65b-aa91ff45398d}-iTunes.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\iTunes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\LastFM.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a17b6c96-9797-49e4-8594-93566c936f5e}-LastFM.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\LastFM.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Movies.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4fc5e1af-e50f-47e3-924f-754a320b0f6a}-Movies.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Movies.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MovingPictures.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c3a20bfe-34a8-4588-a9ad-895239107c7f}-MovingPictures.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\MovingPictures.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Music.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7239f258-240a-4aa7-8ed0-f0e34f8e50be}-Music.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Music.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MusicPlaying.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{50805631-781c-4cc5-a51b-118f6f210f21}-MusicPlaying.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\MusicPlaying.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MusicPlaylists.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d15e33f7-bbb2-4802-ac5e-dca582c23568}-MusicPlaylists.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\MusicPlaylists.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\mvCentral.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b91d6dd2-5634-4b26-8ced-b98b6eca2e0a}-mvCentral.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\mvCentral.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MyFilms.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d27f259f-6b38-4e72-b5d5-f3da1075d870}-MyFilms.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\MyFilms.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MyLyrics.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{227f2276-c32a-45df-b5b9-d9b18cd6cab6}-MyLyrics.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\MyLyrics.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\News.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{77afd42f-d097-4b8b-be76-7c0fcec67a3d}-News.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\News.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\OnlineVideos.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{51fecadf-1922-4ba2-981f-9d8fe5b6f3ad}-OnlineVideos.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\OnlineVideos.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Pictures.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{945637d7-6700-457b-bbc8-d73d7ff068a3}-Pictures.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Pictures.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Plugins.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{18e8c23c-0c6f-49aa-995c-d88314774a80}-Plugins.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Plugins.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Radio.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{269e3d95-842a-46d7-83df-01f847539cf5}-Radio.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Radio.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Settings.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ac0eb487-5714-4285-965c-abf5e6531e7a}-Settings.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Settings.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\ShowTimes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d9e19ccd-a7e7-442d-b3da-946fa1c769d2}-ShowTimes.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\ShowTimes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Teletext.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cc1fff85-30df-4a95-acd5-f15be613da30}-Teletext.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Teletext.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Trailers.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6a2a4c9d-9da9-4211-8f81-7b7066781b08}-Trailers.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Trailers.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Trakt.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d5a7798d-bc0d-40d2-ab92-e0c59db1164a}-Trakt.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Trakt.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{32cc851c-53a4-4366-8729-b3a4cb03ccc2}-TV.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\TV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvGuide.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1a628bdb-7510-4a16-a7c5-0cde5d7078e2}-TvGuide.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\TvGuide.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvRecs.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a191b524-83ce-46ed-b7f1-64bd8687600d}-TvRecs.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\TvRecs.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvSeries.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4f15084f-0ecd-4e70-9af4-e565f79d8f2c}-TvSeries.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\TvSeries.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Twitter.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{508c2980-9555-4301-8edb-64c852d6e3e2}-Twitter.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Twitter.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Weather.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3c22eedf-434f-4d1e-8cf4-bd41381c791b}-Weather.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Weather.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\WeatherLite.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f241c80d-38fe-4eb0-bdca-86d5e1ed5324}-WeatherLite.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\WeatherLite.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Wikipedia.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{761c5cbb-09b5-45e2-960d-90d82705854f}-Wikipedia.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\Wikipedia.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3d33f54e-cca8-4503-a96f-12c8ba1d7c2d}-YouTube.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\YouTube.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube-MP.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8e12f7bb-835e-431a-9845-14030a55469a}-YouTube-MP.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\YouTube-MP.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube-MV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bdfb14ac-3c21-4a17-9024-95079378a40c}-YouTube-MV.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\ShortCuter\YouTube-MV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Skin\Default\ShortCuter.Navigator.DialogMenu.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e14cdee3-68a7-46fe-8ce7-d47b0f01dc60}-ShortCuter.Navigator.DialogMenu.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Default\ShortCuter.Navigator.DialogMenu.xml</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="DefaultWideSkin">
+        <ParentGroup />
+        <DisplayName>DefaultWide Skin</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Default Wide Skin (16:9) for Navigator dialog</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\BasicHome.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6fcd1c3c-337b-4d85-823e-1e8c36b39feb}-BasicHome.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\BasicHome.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\BD.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7abbd813-dd94-43da-a1e4-6ddf4c6c9cc1}-BD.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\BD.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\DVD.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d2ec063c-7dff-41fa-97dc-7303a5141d61}-DVD.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\DVD.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\FileExplorer.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{98933eb4-7147-4156-aaba-259152281a96}-FileExplorer.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\FileExplorer.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Fullscreen.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{052e924f-9fec-4a78-a911-a43996cb1e54}-Fullscreen.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Fullscreen.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Games.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{93eb9b82-64e0-4d6c-9e83-f4bf338f8353}-Games.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Games.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Home.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c86f8111-3934-4c80-ae74-72c57b203ca6}-Home.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Home.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Htpcinfo.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c13c21e4-e1cc-436d-b15f-e1109f9031d9}-Htpcinfo.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Htpcinfo.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{af82d3c9-6589-490f-90f1-4c6b455444a0}-IMDb.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\IMDb.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb-MP.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ed9f85bf-d0d5-4001-9bba-75c5511edbd4}-IMDb-MP.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\IMDb-MP.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb-MV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8180e437-d90c-430e-8ba8-de3af6863a04}-IMDb-MV.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\IMDb-MV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Internet.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0f3184ce-7e5b-41eb-87ea-558bde568117}-Internet.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Internet.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\iTunes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fb582107-72ac-4984-ba3d-8b5a865ba072}-iTunes.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\iTunes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\LastFM.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{15ac8644-7371-40d2-9edc-075a0e198e75}-LastFM.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\LastFM.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Movies.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a228021f-72d3-4efd-95e7-8ffa4033b983}-Movies.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Movies.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MovingPictures.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{84bf7084-a0a1-4561-99e1-7ce4ba15b14e}-MovingPictures.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\MovingPictures.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Music.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{35fb3d29-6b2c-458e-b089-42087a7f494c}-Music.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Music.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MusicPlaying.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9d677a07-0f0f-47e8-b169-dfd640d72957}-MusicPlaying.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\MusicPlaying.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MusicPlaylists.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6f2c5bc7-a1d6-4738-ac85-f7b57a0d7d71}-MusicPlaylists.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\MusicPlaylists.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\mvCentral.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b53c95c5-2ad6-4c1d-a969-a785d9ff82be}-mvCentral.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\mvCentral.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MyFilms.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{dc567171-2616-425a-a558-b392132de730}-MyFilms.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\MyFilms.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MyLyrics.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{660607a0-11ad-4280-ab8c-68aba074fb69}-MyLyrics.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\MyLyrics.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\News.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a95539bb-b627-4581-b360-b9c93f8ebc43}-News.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\News.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\OnlineVideos.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{99988174-5ba9-401a-beaa-61200ec90d0c}-OnlineVideos.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\OnlineVideos.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Pictures.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a56d6a45-dfd7-46c0-8e63-173a80a781f9}-Pictures.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Pictures.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Plugins.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d3e78409-b6f8-410f-b976-4c4d55cf1585}-Plugins.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Plugins.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Radio.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c5240ac8-bf74-43fc-92e5-fc54c775b8d5}-Radio.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Radio.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Settings.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9e4b8ba4-37d6-46a0-be99-7a867ce1cbdb}-Settings.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Settings.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\ShowTimes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9d9f5a32-1fd7-4591-be2e-78d8afe1f6f7}-ShowTimes.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\ShowTimes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Teletext.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a0f2cd4c-85b0-4fd4-9cc3-ea3ae587469c}-Teletext.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Teletext.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Trailers.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3bd8871f-77b0-4175-bd07-9b11d65bfd7f}-Trailers.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Trailers.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Trakt.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ea67e5af-d67e-444e-a39d-37890ec976fe}-Trakt.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Trakt.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{675d2f36-91a7-443e-83d3-8375b77d4e8f}-TV.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\TV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvGuide.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{93c7078c-4b89-4a8b-8abf-56eb2199f060}-TvGuide.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\TvGuide.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvRecs.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{092f3a3d-ddfd-4572-8df7-67a8995f5dd7}-TvRecs.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\TvRecs.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvSeries.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{46f82fe8-bac4-4ea5-9035-6d3e7e7c4097}-TvSeries.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\TvSeries.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Twitter.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4f3f8c0b-15dc-41e4-9b5b-cbb177583a7c}-Twitter.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Twitter.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Weather.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ac99a14a-35be-4330-952c-a07887d63f73}-Weather.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Weather.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\WeatherLite.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{15f0860c-0fba-40a1-b884-5659a1aea144}-WeatherLite.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\WeatherLite.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Wikipedia.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9797a273-369e-49d0-ad6f-6cee9b69acc8}-Wikipedia.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\Wikipedia.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d63750c6-f169-449c-be10-9128eb602827}-YouTube.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\YouTube.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube-MP.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6b55a897-cb50-461a-afd5-66a5c6bf210e}-YouTube-MP.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\YouTube-MP.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube-MV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{338548dd-61ba-4b6f-82bd-872725dca116}-YouTube-MV.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ShortCuter\YouTube-MV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Skin\DefaultWide\ShortCuter.Navigator.DialogMenu.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ff2bb628-8281-413c-b4f0-76f568c8353d}-ShortCuter.Navigator.DialogMenu.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\ShortCuter.Navigator.DialogMenu.xml</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="TitanSkin">
+        <ParentGroup />
+        <DisplayName>Titan Skin</DisplayName>
+        <DefaulChecked>false</DefaulChecked>
+        <Description>Titan Skin for Navigator dialog</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\BasicHome.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{787d15c5-cfc8-4cd4-8ca9-9d78c4c4cb09}-BasicHome.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\BasicHome.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\BD.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{118d49b8-8a3f-4f2a-8918-0b230a38e5c1}-BD.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\BD.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\DVD.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e3401ff3-0ef4-49b6-a0b2-16888a264c58}-DVD.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\DVD.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\FileExplorer.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{63bf795c-3895-4f7a-a2eb-8b0c63656f23}-FileExplorer.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\FileExplorer.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Fullscreen.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{00fcbc69-0aa4-46b5-a368-06d719dd357b}-Fullscreen.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Fullscreen.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Games.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{11846b8a-b443-4f1a-b660-d6662334d2f6}-Games.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Games.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Home.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e4fd50cd-beb8-4a7f-a512-970a4a6f858a}-Home.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Home.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Htpcinfo.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8bb00c90-49ab-46e7-9a64-662ee06bc0d8}-Htpcinfo.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Htpcinfo.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f4fd8c7d-34ea-42d0-b074-35160bfdd7c6}-IMDb.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\IMDb.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb-MP.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{216a5091-7004-4687-843f-a68a555f9bdf}-IMDb-MP.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\IMDb-MP.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb-MV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{40317ba3-9617-4929-9990-775c4a70c2ec}-IMDb-MV.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\IMDb-MV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Internet.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3e350ef0-caf0-4295-ab4f-6bdbde81cfd9}-Internet.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Internet.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\iTunes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{20fb18f8-b904-4483-bcca-59575b9a5c0c}-iTunes.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\iTunes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\LastFM.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e1bfba72-d30d-41d8-a2e8-8334ff1e846a}-LastFM.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\LastFM.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Movies.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ef1e3b9a-d5ca-4764-9a17-61a26535d152}-Movies.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Movies.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MovingPictures.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4cce6e24-9e0d-48a1-9c89-acc1e71d92c1}-MovingPictures.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\MovingPictures.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Music.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{32599c1f-e052-4ed4-8f14-6ddcc7c2e24f}-Music.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Music.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MusicPlaying.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{660761fa-f298-4c88-a65d-dda724cc7c33}-MusicPlaying.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\MusicPlaying.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MusicPlaylists.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0e34a76a-7f71-4ff2-bfc9-81a9edb24efd}-MusicPlaylists.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\MusicPlaylists.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\mvCentral.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{06c890be-fdc5-4d2f-966b-f1a64833a1ea}-mvCentral.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\mvCentral.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MyFilms.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7fc08922-99b2-4405-aed2-f3dfd8b64788}-MyFilms.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\MyFilms.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MyLyrics.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a3f2f805-73b1-4b16-87c3-0a8f21555146}-MyLyrics.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\MyLyrics.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\News.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{aadbcd1e-ff8a-4c17-ba44-8dd77e3ceb43}-News.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\News.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\OnlineVideos.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{68f59b36-365e-4598-ba99-9837b0d2cdbd}-OnlineVideos.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\OnlineVideos.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Pictures.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0b66dd7c-f00b-4781-a068-01b895dbed3a}-Pictures.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Pictures.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Plugins.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3d601c5c-ab0e-4fea-a9e9-8b5d0602016f}-Plugins.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Plugins.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Radio.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bd61842e-ac0e-409c-8e5a-f33a84e0d46e}-Radio.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Radio.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Settings.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{de9cfca7-fbc4-46f2-a9ba-1e6a63cf12d7}-Settings.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Settings.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\ShowTimes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0b3f39dc-b539-45b7-9fe7-76a6e4c47f32}-ShowTimes.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\ShowTimes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Teletext.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{96e226a2-bfae-4e0e-a875-b9afb067e7fa}-Teletext.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Teletext.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Trailers.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{73ced428-2cce-4d87-8bc9-35a0253e2a9a}-Trailers.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Trailers.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Trakt.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{574c8c35-f526-4bde-9257-e07dae71225d}-Trakt.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Trakt.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2a4ed9ca-85a0-4053-8fac-7e1cb9420422}-TV.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\TV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvGuide.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0376c3d7-5ffd-4cff-89bf-1945fa1906df}-TvGuide.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\TvGuide.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvRecs.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2b821093-61b4-45c4-ac95-c142362dbd1b}-TvRecs.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\TvRecs.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvSeries.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{39fbe276-a0cc-4316-8ae0-081ef4d1c615}-TvSeries.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\TvSeries.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Twitter.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e518eb75-5855-4532-91f6-40bc987b7b6e}-Twitter.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Twitter.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Weather.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5178ccb1-6dc8-44c4-bf5e-2a933b3508f3}-Weather.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Weather.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\WeatherLite.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e8d294ba-bfc3-44e6-b530-3705eaf1a43d}-WeatherLite.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\WeatherLite.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Wikipedia.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{88e01e7b-6e09-41b8-9b56-82b3aba4e00d}-Wikipedia.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\Wikipedia.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{87b620b4-102f-41e2-bdd4-64b9cfaa0cac}-YouTube.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\YouTube.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube-MP.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e1795df0-4582-464b-bff1-00b446d8dedd}-YouTube-MP.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\YouTube-MP.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube-MV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4b13a850-ae9d-4f6e-8fe9-6d19eef08a5b}-YouTube-MV.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ShortCuter\YouTube-MV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Skin\Titan\ShortCuter.Navigator.DialogMenu.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0e19abe2-4973-41a1-a80d-0c3f0b023ba7}-ShortCuter.Navigator.DialogMenu.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\ShortCuter.Navigator.DialogMenu.xml</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="StreamedMPSkin">
+        <ParentGroup />
+        <DisplayName>StreamedMP Skin</DisplayName>
+        <DefaulChecked>false</DefaulChecked>
+        <Description>StreamedMP Skin for Navigator dialog</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\BasicHome.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ced48fbb-8b18-4948-8efd-62ce155729c7}-BasicHome.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\BasicHome.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\BD.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{05d5b8d1-27cc-4a35-aff1-258499f7cd4e}-BD.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\BD.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\DVD.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{37613414-05a3-4002-b517-c0ee3a9d3375}-DVD.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\DVD.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\FileExplorer.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8ba8b7f4-6d59-43eb-a4e6-8e4c97d7a21c}-FileExplorer.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\FileExplorer.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Fullscreen.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7ff42358-da1f-402f-a0ca-fbc29368a7fc}-Fullscreen.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Fullscreen.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Games.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d3408627-5251-4a3f-a63b-00be76283058}-Games.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Games.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Home.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{152d90d0-6804-433a-aa5f-890eb56b694e}-Home.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Home.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Htpcinfo.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2f609fe7-fe24-43b1-b835-1d8728dfd311}-Htpcinfo.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Htpcinfo.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7d053078-a392-4d5b-969d-688e831c22c0}-IMDb.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\IMDb.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb-MP.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{99980f80-fdb9-4e25-aa1e-f027738f4f00}-IMDb-MP.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\IMDb-MP.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb-MV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{25b78972-a797-4c42-8289-fb6a64a3df44}-IMDb-MV.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\IMDb-MV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Internet.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0fe61bea-fca4-497b-8d9c-59ff7b16d52c}-Internet.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Internet.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\iTunes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0a399cba-25f9-4115-b37d-ff7fec4e1b81}-iTunes.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\iTunes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\LastFM.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{aa0cc4bc-715f-4394-be04-f2e5f3571360}-LastFM.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\LastFM.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Movies.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{935dc1f0-f3ce-4314-9ad6-837b5f40b7b2}-Movies.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Movies.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MovingPictures.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e289034c-e56b-4fdc-b498-153da6cfe730}-MovingPictures.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\MovingPictures.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Music.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c4574d73-48d9-4bba-b057-7514a7daf848}-Music.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Music.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MusicPlaying.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e9a7e291-8c01-4e9b-a7d4-e1fd9f0e6679}-MusicPlaying.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\MusicPlaying.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MusicPlaylists.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{15bf594f-c1ea-47ec-8dc9-c406325cdb12}-MusicPlaylists.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\MusicPlaylists.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\mvCentral.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e49e009d-0783-49b5-8510-e527c1e63e82}-mvCentral.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\mvCentral.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MyFilms.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d473e9a9-3b5f-43d5-baf2-fa887cd02913}-MyFilms.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\MyFilms.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MyLyrics.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{13755f9b-d264-4ae5-ac25-047d0bd4e259}-MyLyrics.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\MyLyrics.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\News.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f06960f9-c8e2-4b90-b4ea-a6d62724ed7a}-News.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\News.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\OnlineVideos.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1bb7c2c7-0289-48f9-8bf1-f716c17b46b8}-OnlineVideos.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\OnlineVideos.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Pictures.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{99ca41c8-4bf3-47a6-9e50-3434a9fc0585}-Pictures.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Pictures.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Plugins.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b098b74e-f812-4bca-99ba-a51018c2d587}-Plugins.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Plugins.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Radio.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cf41c1ce-9ee2-4040-bd13-ff4cfae79b25}-Radio.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Radio.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Settings.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bdedeaa1-b2c2-44f6-93d0-df67af0164b4}-Settings.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Settings.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\ShowTimes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{362e6fe3-dde7-4b23-b0b6-19f4080bf1f5}-ShowTimes.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\ShowTimes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Teletext.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0647b532-5bd9-43d5-aafb-c976013b74aa}-Teletext.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Teletext.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Trailers.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8b0ce4b8-26ef-479c-85ff-1300d55af38d}-Trailers.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Trailers.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Trakt.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4543e471-5149-4490-bbe8-339a31135eeb}-Trakt.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Trakt.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d0fdfc2d-52b7-4882-8f57-9260fc45f6df}-TV.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\TV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvGuide.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{22a7962c-3fec-402f-a217-f7291697298e}-TvGuide.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\TvGuide.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvRecs.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8c220eb7-f96f-44d2-aefd-f3e200e24896}-TvRecs.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\TvRecs.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvSeries.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1cef5c9f-a425-4eea-96f7-23864d270347}-TvSeries.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\TvSeries.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Twitter.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{18ab399e-0083-45c9-8da2-846a430de334}-Twitter.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Twitter.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Weather.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6d02b400-e4cf-4ac1-ad34-b2be3dc6718f}-Weather.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Weather.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\WeatherLite.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{de6a82ba-5d14-46a0-bb78-3fda4004c69d}-WeatherLite.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\WeatherLite.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Wikipedia.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1ee16cea-b6ba-4722-9905-119ec1e88d73}-Wikipedia.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\Wikipedia.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1dc34edd-2c70-4ae6-87d2-aed8404df6a5}-YouTube.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\YouTube.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube-MP.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{86d2f8b6-0ffb-46e7-94e4-6ce85aa58ba1}-YouTube-MP.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\YouTube-MP.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube-MV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ed328fac-b6bb-438d-88bf-b74dac6901bb}-YouTube-MV.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\YouTube-MV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Skin\StreamedMP\ShortCuter.Navigator.DialogMenu.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4294f3b7-39f8-4e8e-8da9-c0663f2d6ad9}-ShortCuter.Navigator.DialogMenu.xml</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\ShortCuter.Navigator.DialogMenu.xml</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="BlackGlassNovaHDSkin">
+        <ParentGroup />
+        <DisplayName>Black Glass Nova HD Skin</DisplayName>
+        <DefaulChecked>false</DefaulChecked>
+        <Description>Black Glass Nova HD Skin for Navigator dialog</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\BasicHome.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9ebb1ec1-f3c0-40a5-9ad7-ac77ec8161b1}-BasicHome.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\BasicHome.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\BD.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b7a782a9-72bb-4e59-818b-0346902bfd30}-BD.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\BD.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\DVD.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{70b3b1f3-1c4e-48b2-8aed-5116d665402f}-DVD.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\DVD.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\FileExplorer.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{06c67657-7519-4a25-94ed-b440059b933e}-FileExplorer.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\FileExplorer.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Fullscreen.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c09b8c27-4408-410b-9417-ea198bd2dd00}-Fullscreen.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Fullscreen.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Games.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{758f8db4-36de-4dfa-949e-d32ec692c0e0}-Games.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Games.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Home.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bda1582a-da42-4101-8d8e-366600816783}-Home.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Home.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Htpcinfo.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2ca933da-8552-436d-8336-f18fb5f227fb}-Htpcinfo.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Htpcinfo.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a3b1adf4-6b8d-40bc-aa5a-6189d2b9ec31}-IMDb.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\IMDb.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb-MP.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{51779c55-c698-438d-a819-d15b901a6832}-IMDb-MP.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\IMDb-MP.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb-MV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e713edab-b769-480f-afa2-8ae1632282b4}-IMDb-MV.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\IMDb-MV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Internet.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5dde84f9-fd55-411b-b5fe-40c5ce898027}-Internet.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Internet.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\iTunes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0e146ae6-a5ae-46f0-b72e-10b3878545aa}-iTunes.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\iTunes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\LastFM.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{dc3a62b1-a371-44d1-9b49-946490a349e3}-LastFM.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\LastFM.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Movies.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4ef2556a-4774-4d23-82ab-1f3db012e322}-Movies.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Movies.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MovingPictures.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{975a5790-0f2d-4970-b37b-4873c6042740}-MovingPictures.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\MovingPictures.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Music.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6ca581a0-34b4-4f4e-aac7-a415fed29439}-Music.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Music.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MusicPlaying.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c055f1bb-fcc7-47f6-9d6d-2b3506b4fe4b}-MusicPlaying.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\MusicPlaying.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MusicPlaylists.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a88f7ad1-a34f-454f-9f80-bb079d7400dd}-MusicPlaylists.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\MusicPlaylists.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\mvCentral.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{378c1c1b-19d2-460f-92df-47ef065316bd}-mvCentral.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\mvCentral.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MyFilms.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{704103c9-cd92-4e44-9711-53edb31786e4}-MyFilms.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\MyFilms.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MyLyrics.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8da928f4-1060-481b-a47a-902ad2e167c2}-MyLyrics.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\MyLyrics.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\News.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{07cbe85d-2d83-434e-9fe2-2357873887d9}-News.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\News.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\OnlineVideos.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b30f4c7a-1747-486f-92ff-311b97636e85}-OnlineVideos.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\OnlineVideos.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Pictures.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1bcd457f-fe0b-4d05-9f0b-736c06960ce1}-Pictures.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Pictures.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Plugins.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cabc3932-3c25-48c6-af86-4e05ec463b2c}-Plugins.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Plugins.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Radio.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e920c181-d14c-468d-b794-972e7dd59be7}-Radio.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Radio.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Settings.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9059b0dc-8560-4984-948b-4b892d504bba}-Settings.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Settings.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\ShowTimes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5348c4b0-8e08-4854-ad91-9d6ce9f66f67}-ShowTimes.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\ShowTimes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Teletext.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3c9a77d4-f6f6-4e24-abbd-0717a87bab20}-Teletext.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Teletext.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Trailers.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{96103e9d-b831-4872-a71a-5ca72c8bc459}-Trailers.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Trailers.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Trakt.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{df1607ee-8694-4df3-a996-581300c2ee3b}-Trakt.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Trakt.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4bad7269-244c-4f0b-98ba-1dabb3e6cf2d}-TV.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\TV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvGuide.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{794ffb78-8444-4cb8-96fa-ffb9d3a2f680}-TvGuide.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\TvGuide.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvRecs.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e9268fbf-7b88-422f-a573-56faec5b3860}-TvRecs.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\TvRecs.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvSeries.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{27f62985-ff8e-44e1-93b6-3008a2d0ebfd}-TvSeries.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\TvSeries.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Twitter.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5067343a-f5ea-4be6-8ca9-f8472dfe56c1}-Twitter.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Twitter.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Weather.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d9553082-c090-4010-bcc2-908d81b0a0ab}-Weather.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Weather.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\WeatherLite.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d95320b2-7fef-48a6-a448-6288072c2167}-WeatherLite.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\WeatherLite.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Wikipedia.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1aed7475-70bf-4f1f-82e9-944dbaa5a5b9}-Wikipedia.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\Wikipedia.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{93184b78-51c1-48bf-a231-25d334d7d93d}-YouTube.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\YouTube.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube-MP.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cf98d246-49cd-46f9-887c-d507960ec03c}-YouTube-MP.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\YouTube-MP.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube-MV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4478f0ad-8883-4d8b-9fc8-fa195b0c3753}-YouTube-MV.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter\YouTube-MV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Skin\Black Glass Nova HD\ShortCuter.Navigator.DialogMenu.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fe087be5-a719-4dcc-9e95-666fe7951b99}-ShortCuter.Navigator.DialogMenu.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Black Glass Nova HD\ShortCuter.Navigator.DialogMenu.xml</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="XtremeSkin">
+        <ParentGroup />
+        <DisplayName>Xtreme Skin</DisplayName>
+        <DefaulChecked>false</DefaulChecked>
+        <Description>Xtreme Skin for Navigator dialog</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\BasicHome.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{10d45883-aee3-45bc-94bf-c4b9a36fae76}-BasicHome.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\BasicHome.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\BD.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{00197760-83ec-4408-b9de-d145d02556ab}-BD.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\BD.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\DVD.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b5a7731e-e093-4bea-b6f5-2f2c10cb5253}-DVD.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\DVD.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\FileExplorer.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5b414830-f6c3-4300-89a0-080ba0bc685c}-FileExplorer.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\FileExplorer.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Fullscreen.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2d97342e-c6d9-4de7-9767-51de8ae28a0f}-Fullscreen.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Fullscreen.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Games.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{20195053-b05c-4956-bc1e-b409af743c4f}-Games.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Games.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Home.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2e449e39-1523-42f6-918d-e22cc0b46666}-Home.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Home.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Htpcinfo.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6e29b469-1e6f-4f71-b389-5354f08c0636}-Htpcinfo.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Htpcinfo.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{68fcdebc-204c-4626-9352-06f0ec2a166d}-IMDb.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\IMDb.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb-MP.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f1709060-cd4c-4944-b118-fe6e6722f198}-IMDb-MP.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\IMDb-MP.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\IMDb-MV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{aae52ac4-c71e-426c-a839-382450e71269}-IMDb-MV.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\IMDb-MV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Internet.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{65ffc713-0e3b-42f2-ae13-b3bef0711c32}-Internet.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Internet.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\iTunes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{aa2dab68-6dd9-46e1-a192-3e31f8407909}-iTunes.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\iTunes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\LastFM.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{03b08456-14c9-4295-a985-31c884d33f58}-LastFM.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\LastFM.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Movies.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{136aa7d7-84c0-4ba3-ae2b-f87b8550cb73}-Movies.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Movies.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MovingPictures.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3fd067e8-b42b-4943-9ae3-79218ca1b1b4}-MovingPictures.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\MovingPictures.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Music.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{89ac628f-b5ae-4980-86ff-1208f541d3c7}-Music.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Music.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MusicPlaying.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f952182e-6cef-4caf-a457-d8d118b06942}-MusicPlaying.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\MusicPlaying.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MusicPlaylists.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{48b835b4-787e-4c6a-aa81-115da5d6c4cd}-MusicPlaylists.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\MusicPlaylists.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\mvCentral.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{74adf012-03d3-4add-a25b-bf658ffc5810}-mvCentral.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\mvCentral.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MyFilms.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b0ac58f6-9004-4387-ba19-994206598d27}-MyFilms.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\MyFilms.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\MyLyrics.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a541cac5-5218-4462-98ce-b15c7cb5818a}-MyLyrics.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\MyLyrics.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\News.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{778ad7e8-591f-4687-b8ad-592bde878cd6}-News.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\News.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\OnlineVideos.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f7f2da14-b443-4423-b183-e54d51044b69}-OnlineVideos.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\OnlineVideos.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Pictures.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6fce79d1-6429-48a5-b7f9-a2a238419852}-Pictures.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Pictures.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Plugins.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b5886b6d-5b53-4249-9844-f5c8aa1abc77}-Plugins.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Plugins.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Radio.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{254a628a-c108-452a-9e25-83609dbd9e46}-Radio.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Radio.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Settings.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9d632172-e905-496c-80be-0ebc3b8f91df}-Settings.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Settings.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\ShowTimes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{be4d09df-fa27-4ebf-98ab-c0016620ceec}-ShowTimes.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\ShowTimes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Teletext.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{eb0de6b2-97bc-4f8a-aae1-ade1119726c5}-Teletext.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Teletext.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Trailers.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{27131b22-598e-4be7-a524-b3f942ed48bf}-Trailers.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Trailers.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Trakt.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7b18d0c5-1cdf-49d3-8c61-5b9203eb78b0}-Trakt.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Trakt.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4813616a-8772-4b18-a64d-85bc9164a369}-TV.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\TV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvGuide.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{19b8948c-e494-4ffe-a510-7dcecbf41a9e}-TvGuide.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\TvGuide.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvRecs.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7c696a5c-106a-41bb-8602-5e93d7447062}-TvRecs.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\TvRecs.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\TvSeries.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9658df94-b7b6-4542-917f-769c3abc40db}-TvSeries.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\TvSeries.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Twitter.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f096205f-f35b-403d-a7c9-a3f549c11ef0}-Twitter.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Twitter.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Weather.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7fb52941-9afc-41b8-a108-e9e552a35c0a}-Weather.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Weather.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\WeatherLite.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{71399437-b106-4f05-bee2-ca88d91185d5}-WeatherLite.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\WeatherLite.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\Wikipedia.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fa5f1010-3b89-46d0-a6c3-69562bc16bbd}-Wikipedia.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\Wikipedia.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4043474c-ea1f-40ce-a236-f2f7d48f2c6b}-YouTube.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\YouTube.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube-MP.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3d78ac92-cfd5-432f-bc6e-3c16276fc2f2}-YouTube-MP.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\YouTube-MP.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Icons\YouTube-MV.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1cb8ed5d-8fc1-402f-a49d-9aa3cf8124a1}-YouTube-MV.png</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\YouTube-MV.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Files\Skin\Xtreme\ShortCuter.Navigator.DialogMenu.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1d11e46f-f9b0-4322-8472-1389fa7a80d9}-ShortCuter.Navigator.DialogMenu.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Xtreme\ShortCuter.Navigator.DialogMenu.xml</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+    </Items>
+  </Groups>
+  <Sections>
+    <Items>
+      <SectionItem Guid="4c86f3ec-faa2-484a-89e4-60511a1dec1b" Name="Welcome Screen" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>Welcome to the Extension Installer for [Name]</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Description">
+              <Value>This will install [Name] version [Version] on your computer.
+It is recommended that you close all other applications before continuing.
+Click Next to continue or Cancel to exit Setup.</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value>ShortCuterInstall.png</Value>
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Welcome Screen</PanelName>
+        <WizardButtonsEnum>NextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="81f825e5-4964-479f-9cb0-fb438874823e" Name="BackUp Section" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value>BackUp</Value>
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value>Backup configuration file (-&gt; .old)</Value>
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value>ShortCuterProgress.png</Value>
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="Script" ActionType="Script" ConditionGroup="">
+              <Params>
+                <Items>
+                  <SectionParam Name="Script">
+                    <Value>//css_reference "MpeCore.dll";
+
+using MpeCore.Classes;
+using MpeCore;
+using System.IO;
+
+public class Script
+{
+    public static void Main(PackageClass packageClass, ActionItem actionItem)
+    {
+        string cfgFile = Path.Combine(MpeInstaller.TransformInRealPath("%Config%"), "ShortCuter.xml");
+
+        try
+        {
+            if (File.Exists(cfgFile))
+                File.Copy(cfgFile, cfgFile + ".old", true);
+        }
+        catch { };
+
+        return;
+    }
+}</Value>
+                    <ValueType>Script</ValueType>
+                    <Description />
+                  </SectionParam>
+                  <SectionParam Name="Uninstall Script">
+                    <Value>//css_reference "MpeCore.dll";
+
+using MpeCore.Classes;
+using MpeCore;
+
+public class Script
+{
+    public static void Main(PackageClass packageClass, UnInstallItem item)
+    {
+        return;
+    }
+}
+</Value>
+                    <ValueType>Script</ValueType>
+                    <Description />
+                  </SectionParam>
+                </Items>
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+          </Items>
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Install Section</PanelName>
+        <WizardButtonsEnum>Next</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="d2a2305d-2857-4de2-8637-f7b82544ec9b" Name="Skin Files Selector" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value>Select Skin Files</Value>
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value>Select the skin files will install</Value>
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value>ShortCuterProgress.png</Value>
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+            <SectionParam Name="Description ">
+              <Value>Select the skin files you want to install, and deselect the skin files you do not want to install.</Value>
+              <ValueType>String</ValueType>
+              <Description>Description of this operation</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups>
+          <string>DefaultSkin</string>
+          <string>DefaultWideSkin</string>
+          <string>TitanSkin</string>
+          <string>StreamedMPSkin</string>
+          <string>XtremeSkin</string>
+          <string>BlackGlassNovaHDSkin</string>
+        </IncludedGroups>
+        <PanelName>Tree View Selector</PanelName>
+        <WizardButtonsEnum>Next</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="3754b874-3d36-44b6-94a2-6e16f35a2a59" Name="Install Section" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value>Install</Value>
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value>Plugin installation</Value>
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value>ShortCuterProgress.png</Value>
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="Script" ActionType="Script" ConditionGroup="">
+              <Params>
+                <Items>
+                  <SectionParam Name="Script">
+                    <Value>//css_reference "MpeCore.dll";
+
+using MpeCore.Classes;
+using MpeCore;
+using System.IO;
+
+public class Script
+{
+    public static void Main(PackageClass packageClass, ActionItem actionItem)
+    {
+        string oldBinFile = Path.Combine(MpeInstaller.TransformInRealPath("%Plugins%"), @"process\ShortCuter.dll");
+
+        try
+        {
+            if (File.Exists(oldBinFile))
+                File.Delete(oldBinFile);
+        }
+        catch { };
+
+        return;
+    }
+}
+</Value>
+                    <ValueType>Script</ValueType>
+                    <Description />
+                  </SectionParam>
+                  <SectionParam Name="Uninstall Script">
+                    <Value>//css_reference "MpeCore.dll";
+
+using MpeCore.Classes;
+using MpeCore;
+
+public class Script
+{
+    public static void Main(PackageClass packageClass, UnInstallItem item)
+    {
+        return;
+    }
+}
+</Value>
+                    <ValueType>Script</ValueType>
+                    <Description />
+                  </SectionParam>
+                </Items>
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="">
+              <Params>
+                <Items />
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+          </Items>
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Install Section</PanelName>
+        <WizardButtonsEnum>Next</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="7d00dbb1-8069-40ce-af5e-1cf3fcc341b0" Name="Setup Complete" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>The Extension Installer Wizard has successfully installed [Name].</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value>ShortCuterInstall.png</Value>
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Show radio buttons">
+              <Value>NO</Value>
+              <ValueType>Bool</ValueType>
+              <Description>Use radiobutton in place of combobox</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="ConfigurePlugin" ActionType="ConfigurePlugin" ConditionGroup="Configuration">
+              <Params>
+                <Items>
+                  <SectionParam Name="Path to plugin">
+                    <Value>%Plugins%\windows\ShortCuter.dll</Value>
+                    <ValueType>Template</ValueType>
+                    <Description>Path to the plugin like 
+ %Plugins%\Windows\plugin.dll</Description>
+                  </SectionParam>
+                </Items>
+              </Params>
+              <ExecuteLocation>AfterPanelHide</ExecuteLocation>
+            </ActionItem>
+          </Items>
+        </Actions>
+        <IncludedGroups>
+          <string>Configuration</string>
+        </IncludedGroups>
+        <PanelName>Setup Complete</PanelName>
+        <WizardButtonsEnum>Finish</WizardButtonsEnum>
+      </SectionItem>
+    </Items>
+  </Sections>
+  <Dependencies>
+    <Items>
+      <DependencyItem>
+        <Type>MediaPortal</Type>
+        <Id />
+        <MinVersion>
+          <Major>1</Major>
+          <Minor>1</Minor>
+          <Build>6</Build>
+          <Revision>27644</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>1</Major>
+          <Minor>1</Minor>
+          <Build>6</Build>
+          <Revision>27644</Revision>
+        </MaxVersion>
+        <WarnOnly>false</WarnOnly>
+        <Message>requires MediaPortal version 1.1.6.27644 to 1.1.6.27644.</Message>
+        <Name>MediaPortal</Name>
+      </DependencyItem>
+    </Items>
+  </Dependencies>
+  <PluginDependencies>
+    <Items />
+  </PluginDependencies>
+  <GeneralInfo>
+    <Name>ShortCut'er</Name>
+    <Id>8f7a9dd8-c238-4d3d-b50d-20b7ca8d296e</Id>
+    <Author>nicsergio</Author>
+    <HomePage>http://www.team-mediaportal.com/extensions/input-output/shortcuter</HomePage>
+    <ForumPage>http://forum.team-mediaportal.com/threads/shortcuter-plugin-v2.121721/</ForumPage>
+    <UpdateUrl>https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/Release/ShortCuter/ShortCuter.Update.xml</UpdateUrl>
+    <Version>
+      <Major>2</Major>
+      <Minor>1</Minor>
+      <Build>3</Build>
+      <Revision>0</Revision>
+    </Version>
+    <ExtensionDescription>ShortCut'er let you create keyboard shortcuts to any MP screen, like TV, Videos, Music, etc..
+
+For each shortcut you can define a keystroke combination such as:
+
+&lt;CTRL&gt; + &lt;ALT&gt; + &lt;SHIFT&gt; + &lt;KEY&gt;​
+
+The plugin also integrates the function 'Skin Navigator', which allows you to configure a dialog box with the most used links.</ExtensionDescription>
+    <VersionDescription>  - correct forcing Caps-Lock &amp; Num-Lock at start-up
+  - management restore forcing when MP closed
+</VersionDescription>
+    <DevelopmentStatus>Stable</DevelopmentStatus>
+    <OnlineLocation>https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/Release/ShortCuter/ShortCuter.mpe1</OnlineLocation>
+    <ReleaseDate>2015-02-01T23:10:13</ReleaseDate>
+    <Tags>shortcut,keys,keyboard,imon,remote,skin,navigator</Tags>
+    <Location>..\ShortCuter.mpe1</Location>
+    <Params>
+      <Items>
+        <SectionParam Name="Icon">
+          <Value>ShortCuter.png</Value>
+          <ValueType>File</ValueType>
+          <Description>The icon file of the package (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Online Icon">
+          <Value>https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/Release/ShortCuter/MpeProject/ShortCuter.png</Value>
+          <ValueType>String</ValueType>
+          <Description>The icon file of the package stored online (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Configuration file">
+          <Value>%Plugins%\windows\ShortCuter.dll</Value>
+          <ValueType>Template</ValueType>
+          <Description>The file used to configure the extension.
+ If it has .exe extension the will be executed.
+ If it has .dll extension it's started like MP plugin configuration.</Description>
+        </SectionParam>
+        <SectionParam Name="Online Screenshots">
+          <Value>https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/Release/ShortCuter/Screenshots/Config.png;https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/Release/ShortCuter/Screenshots/KeyAssign.png;https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/Release/ShortCuter/Screenshots/SkinNavConfig.png;https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/Release/ShortCuter/Screenshots/Skin/BlackGlassNovaHD-CustomList.png;https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/Release/ShortCuter/Screenshots/Skin/Titan-CustomList.png;https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/Release/ShortCuter/Screenshots/Skin/Titan-CustomPanel.png;https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/Release/ShortCuter/Screenshots/Skin/Xtreme-CustomList.png;https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/Release/ShortCuter/Screenshots/Skin/Xtreme-CustomPanel.png;https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/Release/ShortCuter/Screenshots/Skin/DefaulWide-DefaultDialog.png</Value>
+          <ValueType>String</ValueType>
+          <Description>Online stored screenshot urls separated by ; </Description>
+        </SectionParam>
+        <SectionParam Name="Force to uninstall on update">
+          <Value>YES</Value>
+          <ValueType>Bool</ValueType>
+          <Description>Show dialog and force to uninstall previous version when updating an extension. Should only be disabled if you are using an NSIS/MSI installer.</Description>
+        </SectionParam>
+      </Items>
+    </Params>
+  </GeneralInfo>
+  <UniqueFileList>
+    <Items>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>Files\ShortCuter.dll</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{1beec201-5831-47af-a4f5-9be7622a78a3}-ShortCuter.dll</ZipFileName>
+        <DestinationFilename>%Plugins%\windows\ShortCuter.dll</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\BasicHome.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{8451b7f5-d3ca-47d9-a1ae-c968935fc714}-BasicHome.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\BasicHome.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\BD.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b0a026f9-c944-4bc0-99da-47a5054e4a23}-BD.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\BD.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\DVD.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{32b6a08c-7b5f-42a9-b662-12119eb41fb5}-DVD.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\DVD.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\FileExplorer.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{43d9df39-e8ad-46c1-8e61-fc1b6ff9255e}-FileExplorer.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\FileExplorer.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Fullscreen.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{88ec7902-3fa7-4961-b2c9-5a3926ea7e06}-Fullscreen.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Fullscreen.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Games.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{90bcb4af-d618-418e-b2be-9bc0327c66a3}-Games.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Games.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Home.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ce46b0e5-1f75-43bc-9940-a3e122e9a616}-Home.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Home.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Htpcinfo.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{dac1b535-80a9-4345-9417-e3e4bd21f72e}-Htpcinfo.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Htpcinfo.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\IMDb.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{cd8d58cd-79ff-4bc2-af4d-7fec23f12780}-IMDb.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\IMDb.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\IMDb-MP.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{9bfedf73-807a-481b-8e52-af01a2884a7b}-IMDb-MP.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\IMDb-MP.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\IMDb-MV.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b7a8ef9e-739f-4492-91ce-5f8821fd1c04}-IMDb-MV.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\IMDb-MV.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Internet.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{16fc28c8-c395-4a19-9593-0985612bb12c}-Internet.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Internet.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\iTunes.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{35b182f5-11f1-451e-b65b-aa91ff45398d}-iTunes.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\iTunes.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\LastFM.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a17b6c96-9797-49e4-8594-93566c936f5e}-LastFM.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\LastFM.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Movies.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{4fc5e1af-e50f-47e3-924f-754a320b0f6a}-Movies.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Movies.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\MovingPictures.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{c3a20bfe-34a8-4588-a9ad-895239107c7f}-MovingPictures.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\MovingPictures.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Music.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{7239f258-240a-4aa7-8ed0-f0e34f8e50be}-Music.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Music.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\MusicPlaying.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{50805631-781c-4cc5-a51b-118f6f210f21}-MusicPlaying.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\MusicPlaying.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\MusicPlaylists.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{d15e33f7-bbb2-4802-ac5e-dca582c23568}-MusicPlaylists.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\MusicPlaylists.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\mvCentral.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b91d6dd2-5634-4b26-8ced-b98b6eca2e0a}-mvCentral.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\mvCentral.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\MyFilms.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{d27f259f-6b38-4e72-b5d5-f3da1075d870}-MyFilms.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\MyFilms.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\MyLyrics.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{227f2276-c32a-45df-b5b9-d9b18cd6cab6}-MyLyrics.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\MyLyrics.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\News.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{77afd42f-d097-4b8b-be76-7c0fcec67a3d}-News.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\News.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\OnlineVideos.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{51fecadf-1922-4ba2-981f-9d8fe5b6f3ad}-OnlineVideos.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\OnlineVideos.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Pictures.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{945637d7-6700-457b-bbc8-d73d7ff068a3}-Pictures.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Pictures.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Plugins.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{18e8c23c-0c6f-49aa-995c-d88314774a80}-Plugins.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Plugins.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Radio.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{269e3d95-842a-46d7-83df-01f847539cf5}-Radio.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Radio.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Settings.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ac0eb487-5714-4285-965c-abf5e6531e7a}-Settings.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Settings.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\ShowTimes.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{d9e19ccd-a7e7-442d-b3da-946fa1c769d2}-ShowTimes.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\ShowTimes.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Teletext.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{cc1fff85-30df-4a95-acd5-f15be613da30}-Teletext.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Teletext.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Trailers.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6a2a4c9d-9da9-4211-8f81-7b7066781b08}-Trailers.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Trailers.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Trakt.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{d5a7798d-bc0d-40d2-ab92-e0c59db1164a}-Trakt.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Trakt.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\TV.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{32cc851c-53a4-4366-8729-b3a4cb03ccc2}-TV.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\TV.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\TvGuide.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{1a628bdb-7510-4a16-a7c5-0cde5d7078e2}-TvGuide.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\TvGuide.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\TvRecs.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a191b524-83ce-46ed-b7f1-64bd8687600d}-TvRecs.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\TvRecs.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\TvSeries.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{4f15084f-0ecd-4e70-9af4-e565f79d8f2c}-TvSeries.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\TvSeries.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Twitter.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{508c2980-9555-4301-8edb-64c852d6e3e2}-Twitter.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Twitter.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Weather.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3c22eedf-434f-4d1e-8cf4-bd41381c791b}-Weather.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Weather.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\WeatherLite.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f241c80d-38fe-4eb0-bdca-86d5e1ed5324}-WeatherLite.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\WeatherLite.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\Wikipedia.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{761c5cbb-09b5-45e2-960d-90d82705854f}-Wikipedia.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\Wikipedia.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\YouTube.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3d33f54e-cca8-4503-a96f-12c8ba1d7c2d}-YouTube.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\YouTube.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\YouTube-MP.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{8e12f7bb-835e-431a-9845-14030a55469a}-YouTube-MP.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\YouTube-MP.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Icons\YouTube-MV.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{bdfb14ac-3c21-4a17-9024-95079378a40c}-YouTube-MV.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\YouTube-MV.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Skin\Default\ShortCuter.Navigator.DialogMenu.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{e14cdee3-68a7-46fe-8ce7-d47b0f01dc60}-ShortCuter.Navigator.DialogMenu.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Default\ShortCuter.Navigator.DialogMenu.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Skin\DefaultWide\ShortCuter.Navigator.DialogMenu.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ff2bb628-8281-413c-b4f0-76f568c8353d}-ShortCuter.Navigator.DialogMenu.xml</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\ShortCuter.Navigator.DialogMenu.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Skin\Titan\ShortCuter.Navigator.DialogMenu.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{0e19abe2-4973-41a1-a80d-0c3f0b023ba7}-ShortCuter.Navigator.DialogMenu.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\ShortCuter.Navigator.DialogMenu.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Skin\StreamedMP\ShortCuter.Navigator.DialogMenu.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{4294f3b7-39f8-4e8e-8da9-c0663f2d6ad9}-ShortCuter.Navigator.DialogMenu.xml</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\ShortCuter.Navigator.DialogMenu.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Skin\Black Glass Nova HD\ShortCuter.Navigator.DialogMenu.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{fe087be5-a719-4dcc-9e95-666fe7951b99}-ShortCuter.Navigator.DialogMenu.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Black Glass Nova HD\ShortCuter.Navigator.DialogMenu.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>Files\Skin\Xtreme\ShortCuter.Navigator.DialogMenu.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{1d11e46f-f9b0-4322-8472-1389fa7a80d9}-ShortCuter.Navigator.DialogMenu.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Xtreme\ShortCuter.Navigator.DialogMenu.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="true" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>ShortCuterInstall.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{72316e06-3525-43f4-8c74-89ee9db1542f}-ShortCuterInstall.png</ZipFileName>
+        <DestinationFilename />
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="true" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>ShortCuterProgress.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{dc29044e-b606-4dfa-b349-4417f5dcc560}-ShortCuterProgress.png</ZipFileName>
+        <DestinationFilename />
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="true" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>ShortCuter.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{91dbdb57-c3c0-4c8c-9336-50c95dfff0d1}-ShortCuter.png</ZipFileName>
+        <DestinationFilename />
+      </FileItem>
+    </Items>
+  </UniqueFileList>
+  <ProjectSettings>
+    <FolderGroups>
+      <FolderGroup InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName />
+        <ZipFileName>Installer{CopyFile}\{258393f1-bbd5-4a96-adf8-8f80b13b5542}-</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\ShortCuter\</DestinationFilename>
+        <Folder>Files\Icons</Folder>
+        <Group>DefaultSkin</Group>
+        <Recursive>true</Recursive>
+      </FolderGroup>
+      <FolderGroup InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName />
+        <ZipFileName>Installer{CopyFile}\{9ad42df5-2dfa-4a69-8096-536587f7c598}-</ZipFileName>
+        <DestinationFilename>%Skin%\Black Glass Nova HD\Media\ShortCuter</DestinationFilename>
+        <Folder>Files\Icons</Folder>
+        <Group>BlackGlassNovaHDSkin</Group>
+        <Recursive>true</Recursive>
+      </FolderGroup>
+      <FolderGroup InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName />
+        <ZipFileName>Installer{CopyFile}\{6b510380-4afc-4fad-8816-3366fc6e2a9b}-</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\ShortCuter\</DestinationFilename>
+        <Folder>Files\Icons</Folder>
+        <Group>TitanSkin</Group>
+        <Recursive>true</Recursive>
+      </FolderGroup>
+      <FolderGroup InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName />
+        <ZipFileName>Installer{CopyFile}\{08c25eb8-cc13-4090-9eb0-1628d4c379f8}-</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\ShortCuter\</DestinationFilename>
+        <Folder>Files\Icons</Folder>
+        <Group>StreamedMPSkin</Group>
+        <Recursive>true</Recursive>
+      </FolderGroup>
+      <FolderGroup InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName />
+        <ZipFileName>Installer{CopyFile}\{664b0cfa-cabe-442f-9682-691692a5b417}-</ZipFileName>
+        <DestinationFilename>%Skin%\Xtreme\Media\ShortCuter\</DestinationFilename>
+        <Folder>Files\Icons</Folder>
+        <Group>XtremeSkin</Group>
+        <Recursive>true</Recursive>
+      </FolderGroup>
+    </FolderGroups>
+    <ProjectFilename>ShortCuter.xmp2</ProjectFilename>
+    <UpdatePath1>..\ShortCuter.Update.xml</UpdatePath1>
+    <UpdatePath2 />
+    <UpdatePath3 />
+  </ProjectSettings>
+  <IsSkin>false</IsSkin>
+</PackageClass>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>2821976</id>
+  <defaultcontrol>0</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>white.png</texture>
+      <colordiffuse>201e90ff</colordiffuse>
+      <visible>!window.isvisible(602)+!window.isvisible(2005)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>256</posX>
+      <posY>80</posY>
+      <width>820</width>
+      <height>530</height>
+      <texture>context_background.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!window.isvisible(602)+!window.isvisible(2005)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>256</posX>
+      <posY>80</posY>
+      <width>820</width>
+      <height>530</height>
+      <texture>context_background.png</texture>
+      <colordiffuse>bbffffff</colordiffuse>
+      <visible>window.isvisible(602)|window.isvisible(2005)</visible>
+    </control>
+    <control>
+      <description>Heading text label</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>360</posX>
+      <posY>120</posY>
+      <label>181</label>
+      <width>740</width>
+      <font>font16</font>
+      <textcolor>FFFFFFFF</textcolor>
+    </control>
+    <control>
+      <description>GFX-Heading "menu" text label</description>
+      <type>label</type>
+      <id>5</id>
+      <posX>360</posX>
+      <posY>105</posY>
+      <width>426</width>
+      <label>924</label>
+      <font>font9</font>
+      <textcolor>90ffffff</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Exit button</description>
+      <type>button</type>
+      <id>2</id>
+      <posX>1015</posX>
+      <posY>105</posY>
+      <width>30</width>
+      <height>30</height>
+      <textureFocus>top_exit_enabled.png</textureFocus>
+      <textureNoFocus>top_exit_disabled.png</textureNoFocus>
+      <label>-</label>
+    </control>
+
+    <control>
+      <type>group</type>
+      <description>list view group</description>
+      <visible>string.equals(#ShortCuter.Navigator.DialogView,List)</visible>
+
+      <control>
+        <description>links list</description>
+        <type>listcontrol</type>
+        <id>3</id>
+        <posX>420</posX>
+        <posY>160</posY>
+        <width>580</width>
+        <height>420</height>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <spinCanFocus>no</spinCanFocus>
+        <spinPosX>940</spinPosX>
+        <spinPosY>550</spinPosY>
+      </control>
+      <control>
+        <description>selected icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>295</posX>
+        <posY>280</posY>
+        <width>100</width>
+        <height>100</height>
+        <texture>#ShortCuter.Navigator.SelectedIcon</texture>
+      </control>
+    </control>
+
+    <control>
+      <type>group</type>
+      <description>panel view group</description>
+      <visible>string.equals(#ShortCuter.Navigator.DialogView,Panel)</visible>
+      <control>
+        <description>links panel</description>
+        <type>thumbnailpanel</type>
+        <id>6</id>
+        <posX>320</posX>
+        <posY>165</posY>
+        <width>780</width>
+        <height>450</height>
+        <scrollOffset>1</scrollOffset>
+        <onup>2</onup>
+        <ondown>2</ondown>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <itemWidthBig>145</itemWidthBig>
+        <itemHeightBig>130</itemHeightBig>
+        <thumbWidthBig>90</thumbWidthBig>
+        <thumbHeightBig>90</thumbHeightBig>
+        <textureWidthBig>100</textureWidthBig>
+        <textureHeightBig>100</textureHeightBig>
+        <thumbPosXBig>3</thumbPosXBig>
+        <thumbPosYBig>3</thumbPosYBig>
+        <unfocusedAlpha>120</unfocusedAlpha>
+        <hideUnfocusTexture>no</hideUnfocusTexture>
+        <renderFocusText>yes</renderFocusText>
+        <renderUnfocusText>yes</renderUnfocusText>
+        <imageFolder>-</imageFolder>
+        <imageFolderFocus>-</imageFolderFocus>
+        <textXOff>3</textXOff>
+        <textYOff>5</textYOff>
+        <showFrame>true</showFrame>
+        <frameNoFocus>-</frameNoFocus>
+        <frameFocus>cdthumbframe.png</frameFocus>
+        <keepaspectratio>yes</keepaspectratio>
+        <centered>yes</centered>
+        <spinCanFocus>no</spinCanFocus>
+        <spinPosX>940</spinPosX>
+        <spinPosY>550</spinPosY>
+      </control>
+    </control>
+
+    <control>
+      <description>skin navigator logo</description>
+      <type>image</type>
+      <id>10</id>
+      <posX>287</posX>
+      <posY>100</posY>
+      <width>60</width>
+      <height>60</height>
+    </control>
+  </controls>
+</window>

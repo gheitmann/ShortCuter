@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{4D76B200-01C9-48C6-BA04-DAF0845D56B0}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>My.Common</RootNamespace>
+    <AssemblyName>My.Common</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="SkinItems.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SkinItems.Designer.cs">
+      <DependentUpon>SkinItems.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VersionInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VersionInfo.Designer.cs">
+      <DependentUpon>VersionInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="MediaPortalSkin.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Tools.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\Images\ArrowDown.png" />
+    <Content Include="Resources\Images\ArrowLeft.png" />
+    <Content Include="Resources\Images\ArrowRight.png" />
+    <Content Include="Resources\Images\ArrowUp.png" />
+    <Content Include="Resources\Images\IconEmpty.png" />
+    <Content Include="Resources\Images\IconError.png" />
+    <Content Include="Resources\Images\Info.png" />
+    <Content Include="Resources\Images\Internet.png" />
+    <Content Include="Resources\Images\Ok.png" />
+    <Content Include="Resources\Images\RowAdd.png" />
+    <Content Include="Resources\Images\RowDown.png" />
+    <Content Include="Resources\Images\RowEdit.png" />
+    <Content Include="Resources\Images\RowRemove.png" />
+    <Content Include="Resources\Images\Rows.png" />
+    <Content Include="Resources\Images\RowCopy.png" />
+    <Content Include="Resources\Images\RowUp.png" />
+    <Content Include="Resources\Images\SubRowAdd.png" />
+    <Content Include="Resources\Images\SubRowDown.png" />
+    <Content Include="Resources\Images\SubRowEdit.png" />
+    <Content Include="Resources\Images\SubRowRemove.png" />
+    <Content Include="Resources\Images\SubRows.png" />
+    <Content Include="Resources\Images\SubRowUp.png" />
+    <Content Include="Resources\Images\TreeViewIcons\BasicHome.png" />
+    <Content Include="Resources\Images\TreeViewIcons\BD.png" />
+    <Content Include="Resources\Images\TreeViewIcons\DVD.png" />
+    <Content Include="Resources\Images\TreeViewIcons\FileExplorer.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Fullscreen.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Games.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Home.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Htpcinfo.png" />
+    <Content Include="Resources\Images\TreeViewIcons\IMDb-MP.png" />
+    <Content Include="Resources\Images\TreeViewIcons\IMDb-MV.png" />
+    <Content Include="Resources\Images\TreeViewIcons\IMDb.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Internet.png" />
+    <Content Include="Resources\Images\TreeViewIcons\iTunes.png" />
+    <Content Include="Resources\Images\TreeViewIcons\LastFM.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Movies.png" />
+    <Content Include="Resources\Images\TreeViewIcons\MovingPictures.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Music.png" />
+    <Content Include="Resources\Images\TreeViewIcons\MusicPlaying.png" />
+    <Content Include="Resources\Images\TreeViewIcons\MusicPlaylists.png" />
+    <Content Include="Resources\Images\TreeViewIcons\mvCentral.png" />
+    <Content Include="Resources\Images\TreeViewIcons\MyFilms.png" />
+    <Content Include="Resources\Images\TreeViewIcons\MyLyrics.png" />
+    <Content Include="Resources\Images\TreeViewIcons\News.png" />
+    <Content Include="Resources\Images\TreeViewIcons\OnlineVideos.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Pictures.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Plugins.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Radio.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Settings.png" />
+    <Content Include="Resources\Images\TreeViewIcons\ShowTimes.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Teletext.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Trailers.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Trakt.png" />
+    <Content Include="Resources\Images\TreeViewIcons\TV.png" />
+    <Content Include="Resources\Images\TreeViewIcons\TvGuide.png" />
+    <Content Include="Resources\Images\TreeViewIcons\TvRecs.png" />
+    <Content Include="Resources\Images\TreeViewIcons\TvSeries.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Twitter.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Weather.png" />
+    <Content Include="Resources\Images\TreeViewIcons\WeatherLite.png" />
+    <Content Include="Resources\Images\TreeViewIcons\Wikipedia.png" />
+    <Content Include="Resources\Images\TreeViewIcons\YouTube-MP.png" />
+    <Content Include="Resources\Images\TreeViewIcons\YouTube-MV.png" />
+    <Content Include="Resources\Images\TreeViewIcons\YouTube.png" />
+    <Content Include="Resources\XmlFiles\PopularSkinLinks.xml">
+      <SubType>Designer</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SkinItems.resx">
+      <DependentUpon>SkinItems.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VersionInfo.resx">
+      <DependentUpon>VersionInfo.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <ItemGroup>
+    <Reference Include="Common.Utils">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Common.Utils.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
