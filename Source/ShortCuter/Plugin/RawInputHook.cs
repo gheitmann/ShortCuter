@@ -134,12 +134,10 @@ namespace ShortCuter.Plugin
         }
     }
 
-    [StructLayout(LayoutKind.Explicit)]
+    [StructLayout(LayoutKind.Sequential)]
     public struct RAWINPUT                                                                     //Struttura dati per RawInput
     {
-        [FieldOffset(0)]
         public RAWINPUTHEADER Header;
-        [FieldOffset(16)]
         public RAWKEYBOARD Keyboard;
     }
 

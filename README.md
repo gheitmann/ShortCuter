@@ -25,6 +25,8 @@ msbuild Source/Common/My.Common.csproj /t:Rebuild /p:Configuration=Release /p:Pl
 
 * builds against MediaPortal 1.39 (Release) with 0 errors
 * process plugin starts in the MediaPortal 1.39 x64 test client
+* keyboard shortcuts fire in the MediaPortal 1.39 x64 and x86 client (the RawInput
+  keyboard structure uses the native sequential layout; 2.1.3.0 only worked on x86)
 * package includes Titan dialog skin and 43 recovered ShortCuter icons
 * package passes release preflight and portable client smoke test
 
