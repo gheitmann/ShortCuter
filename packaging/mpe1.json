@@ -1,0 +1,22 @@
+{
+  "name": "ShortCuter",
+  "id": "c8ba32fe-e841-4971-aa08-90b3270a1a45",
+  "version": [
+    2,
+    1,
+    3,
+    2
+  ],
+  "author": "MediaPortal community",
+  "homepage": "",
+  "forum_page": "",
+  "description": "ShortCuter navigation shortcut plugin for MediaPortal.",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/ShortCuter.dll",
+      "dest": "%Plugins%\\Windows\\ShortCuter.dll",
+      "update": "OverwriteIfOlder"
+    }
+  ]
+}
